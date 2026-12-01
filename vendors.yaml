@@ -1,0 +1,12 @@
+vendors:
+  - name: github
+    url: https://www.githubstatus.com/api/v2/incidents.json
+  - name: atlassian
+    url: https://status.atlassian.com/api/v2/incidents.json
+  - name: cloudflare
+    url: https://www.cloudflarestatus.com/api/v2/incidents.json
+  - name: discord
+    url: https://discordstatus.com/api/v2/incidents.json
+  - name: digitalocean
+    url: https://status.digitalocean.com/api/v2/incidents.json
+  

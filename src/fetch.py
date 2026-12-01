@@ -15,4 +15,4 @@ out = Path("raw") / VENDOR / f"{today}.json"
 out.parent.mkdir(parents=True, exist_ok=True)
 out.write_text(json.dumps(data, indent=2))
 
-print(f"saved {len(data['incidents'])} incidents to out")
+print(f"saved {len(data['incidents'])} incidents to {out}")

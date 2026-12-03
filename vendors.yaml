@@ -9,4 +9,29 @@ vendors:
     url: https://discordstatus.com/api/v2/incidents.json
   - name: digitalocean
     url: https://status.digitalocean.com/api/v2/incidents.json
-  
+  - name: dropbox
+    url: https://status.dropbox.com/api/v2/incidents.json
+  - name: zoom
+    url: https://status.zoom.us/api/v2/incidents.json
+  - name: twilio
+    url: https://status.twilio.com/api/v2/incidents.json
+  - name: reddit
+    url: https://www.redditstatus.com/api/v2/incidents.json
+  - name: npm
+    url: https://status.npmjs.org/api/v2/incidents.json
+  - name: pypi
+    url: https://status.python.org/api/v2/incidents.json
+  - name: docker
+    url: https://www.dockerstatus.com/api/v2/incidents.json
+  - name: snowflake
+    url: https://status.snowflake.com/api/v2/incidents.json
+  - name: netlify
+    url: https://www.netlifystatus.com/api/v2/incidents.json
+  - name: sendgrid
+    url: https://status.sendgrid.com/api/v2/incidents.json
+  - name: hubspot
+    url: https://status.hubspot.com/api/v2/incidents.json
+  - name: box
+    url: https://status.box.com/api/v2/incidents.json
+  - name: linode
+    url: https://status.linode.com/api/v2/incidents.json

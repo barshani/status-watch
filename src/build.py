@@ -6,8 +6,12 @@ import duckdb
 log = logging.getLogger("status-watch")
 
 # Order matters: a model can only use tables built before it.
-MODELS = ["stg_incident_snapshots", "stg_incidents"]
-
+MODELS = [
+    "stg_incident_snapshots",
+    "stg_incidents",
+    "stg_incident_update_snapshots",
+    "stg_incident_updates",
+]
 
 def build(db_path="warehouse.duckdb", models_dir="models"):
     con = duckdb.connect(db_path)

@@ -4,9 +4,162 @@
     "name": "Twilio",
     "url": "https://status.twilio.com",
     "time_zone": "America/Los_Angeles",
-    "updated_at": "2026-12-07T08:29:15.791-08:00"
+    "updated_at": "2026-12-07T10:30:07.587-08:00"
   },
   "incidents": [
+    {
+      "id": "h15xwj648p3d",
+      "name": "SMS Delivery Delays from Twilio to Airtel Nigeria",
+      "status": "resolved",
+      "created_at": "2026-12-07T03:42:22.437-08:00",
+      "updated_at": "2026-12-07T09:41:14.748-08:00",
+      "monitoring_at": "2026-12-07T07:28:26.529-08:00",
+      "resolved_at": "2026-12-07T09:41:14.720-08:00",
+      "impact": "minor",
+      "shortlink": "https://stspg.io/nw3dgnssxp1j",
+      "started_at": "2026-12-07T03:42:22.428-08:00",
+      "page_id": "gpkpyklzq55q",
+      "incident_updates": [
+        {
+          "id": "5zmy54tbm7v7",
+          "status": "resolved",
+          "body": "The incident has been resolved and SMS delivery from Twilio to Airtel network subscribers in Nigeria is operating normally.",
+          "incident_id": "h15xwj648p3d",
+          "created_at": "2026-12-07T09:41:14.720-08:00",
+          "updated_at": "2026-12-07T09:41:14.720-08:00",
+          "display_at": "2026-12-07T09:41:14.720-08:00",
+          "affected_components": [
+            {
+              "code": "9z5gsqyjs4rl",
+              "name": "CARRIER NETWORK Middle East & Africa - SMS, Middle East & Africa",
+              "old_status": "operational",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "ldss359qj3qr",
+          "status": "monitoring",
+          "body": "We have observed a recovery in SMS delivery from Twilio to Airtel network subscribers in Nigeria and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+          "incident_id": "h15xwj648p3d",
+          "created_at": "2026-12-07T07:28:26.529-08:00",
+          "updated_at": "2026-12-07T07:28:26.529-08:00",
+          "display_at": "2026-12-07T07:28:26.529-08:00",
+          "affected_components": [
+            {
+              "code": "9z5gsqyjs4rl",
+              "name": "CARRIER NETWORK Middle East & Africa - SMS, Middle East & Africa",
+              "old_status": "degraded_performance",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "nxg5wy6htsj1",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel network subscribers in Nigeria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available.",
+          "incident_id": "h15xwj648p3d",
+          "created_at": "2026-12-07T06:45:33.376-08:00",
+          "updated_at": "2026-12-07T06:45:33.376-08:00",
+          "display_at": "2026-12-07T06:45:33.376-08:00",
+          "affected_components": [
+            {
+              "code": "9z5gsqyjs4rl",
+              "name": "CARRIER NETWORK Middle East & Africa - SMS, Middle East & Africa",
+              "old_status": "degraded_performance",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "9kvbdz7v0129",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel network subscribers in Nigeria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available.",
+          "incident_id": "h15xwj648p3d",
+          "created_at": "2026-12-07T04:45:01.726-08:00",
+          "updated_at": "2026-12-07T04:45:01.726-08:00",
+          "display_at": "2026-12-07T04:45:01.726-08:00",
+          "affected_components": [
+            {
+              "code": "9z5gsqyjs4rl",
+              "name": "CARRIER NETWORK Middle East & Africa - SMS, Middle East & Africa",
+              "old_status": "degraded_performance",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "ylq4tgsh85qy",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel network subscribers in Nigeria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available.",
+          "incident_id": "h15xwj648p3d",
+          "created_at": "2026-12-07T03:44:36.585-08:00",
+          "updated_at": "2026-12-07T03:44:36.585-08:00",
+          "display_at": "2026-12-07T03:44:36.585-08:00",
+          "affected_components": [
+            {
+              "code": "9z5gsqyjs4rl",
+              "name": "CARRIER NETWORK Middle East & Africa - SMS, Middle East & Africa",
+              "old_status": "degraded_performance",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "7dq5tshsb1yz",
+          "status": "investigating",
+          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel network subscribers in Nigeria. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available.",
+          "incident_id": "h15xwj648p3d",
+          "created_at": "2026-12-07T03:42:22.675-08:00",
+          "updated_at": "2026-12-07T03:42:22.675-08:00",
+          "display_at": "2026-12-07T03:42:22.675-08:00",
+          "affected_components": [
+            {
+              "code": "9z5gsqyjs4rl",
+              "name": "CARRIER NETWORK Middle East & Africa - SMS, Middle East & Africa",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "9z5gsqyjs4rl",
+          "name": "SMS, Middle East & Africa",
+          "status": "operational",
+          "created_at": "2023-03-23T22:59:03.032-07:00",
+          "updated_at": "2026-12-07T07:28:26.480-08:00",
+          "position": 2,
+          "description": null,
+          "showcase": false,
+          "start_date": "2023-03-23",
+          "group_id": "0d2nn09nwf3w",
+          "page_id": "gpkpyklzq55q",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
     {
       "id": "s98xd8b3wjx5",
       "name": "SMS Delivery Delays from Twilio to BSNL India",
@@ -125,9 +278,9 @@
         {
           "id": "8qjql0kqnd33",
           "name": "SMS, APAC",
-          "status": "operational",
+          "status": "under_maintenance",
           "created_at": "2019-01-10T08:53:31.990-08:00",
-          "updated_at": "2026-12-07T06:13:04.742-08:00",
+          "updated_at": "2026-12-07T10:30:07.394-08:00",
           "position": 2,
           "description": null,
           "showcase": false,
@@ -551,9 +704,9 @@
         {
           "id": "llgdln3dcs6p",
           "name": "SMS, Europe",
-          "status": "operational",
+          "status": "under_maintenance",
           "created_at": "2019-01-10T08:53:50.789-08:00",
-          "updated_at": "2026-12-07T04:27:54.152-08:00",
+          "updated_at": "2026-12-07T10:20:07.275-08:00",
           "position": 1,
           "description": null,
           "showcase": false,
@@ -571,7 +724,7 @@
       "name": "Voice Call Failures from Twilio Phone Numbers to Romania",
       "status": "investigating",
       "created_at": "2026-12-07T06:41:14.657-08:00",
-      "updated_at": "2026-12-07T07:41:47.639-08:00",
+      "updated_at": "2026-12-07T09:42:10.548-08:00",
       "monitoring_at": null,
       "resolved_at": null,
       "impact": "minor",
@@ -579,6 +732,26 @@
       "started_at": "2026-12-07T06:41:14.647-08:00",
       "page_id": "gpkpyklzq55q",
       "incident_updates": [
+        {
+          "id": "5pvygsr4v2ms",
+          "status": "investigating",
+          "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Romania. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available.",
+          "incident_id": "ccv96c1v4h02",
+          "created_at": "2026-12-07T09:42:10.545-08:00",
+          "updated_at": "2026-12-07T09:42:10.545-08:00",
+          "display_at": "2026-12-07T09:42:10.545-08:00",
+          "affected_components": [
+            {
+              "code": "bnzggd37p61w",
+              "name": "CARRIER NETWORK Europe - Voice, Europe",
+              "old_status": "degraded_performance",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
         {
           "id": "dynnmljmnmrr",
           "status": "investigating",
@@ -725,139 +898,6 @@
           "showcase": false,
           "start_date": null,
           "group_id": null,
-          "page_id": "gpkpyklzq55q",
-          "group": false,
-          "only_show_if_degraded": false
-        }
-      ],
-      "reminder_intervals": null
-    },
-    {
-      "id": "h15xwj648p3d",
-      "name": "SMS Delivery Delays from Twilio to Airtel Nigeria",
-      "status": "monitoring",
-      "created_at": "2026-12-07T03:42:22.437-08:00",
-      "updated_at": "2026-12-07T07:28:26.557-08:00",
-      "monitoring_at": "2026-12-07T07:28:26.529-08:00",
-      "resolved_at": null,
-      "impact": "minor",
-      "shortlink": "https://stspg.io/nw3dgnssxp1j",
-      "started_at": "2026-12-07T03:42:22.428-08:00",
-      "page_id": "gpkpyklzq55q",
-      "incident_updates": [
-        {
-          "id": "ldss359qj3qr",
-          "status": "monitoring",
-          "body": "We have observed a recovery in SMS delivery from Twilio to Airtel network subscribers in Nigeria and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
-          "incident_id": "h15xwj648p3d",
-          "created_at": "2026-12-07T07:28:26.529-08:00",
-          "updated_at": "2026-12-07T07:28:26.529-08:00",
-          "display_at": "2026-12-07T07:28:26.529-08:00",
-          "affected_components": [
-            {
-              "code": "9z5gsqyjs4rl",
-              "name": "CARRIER NETWORK Middle East & Africa - SMS, Middle East & Africa",
-              "old_status": "degraded_performance",
-              "new_status": "operational"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "nxg5wy6htsj1",
-          "status": "identified",
-          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel network subscribers in Nigeria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available.",
-          "incident_id": "h15xwj648p3d",
-          "created_at": "2026-12-07T06:45:33.376-08:00",
-          "updated_at": "2026-12-07T06:45:33.376-08:00",
-          "display_at": "2026-12-07T06:45:33.376-08:00",
-          "affected_components": [
-            {
-              "code": "9z5gsqyjs4rl",
-              "name": "CARRIER NETWORK Middle East & Africa - SMS, Middle East & Africa",
-              "old_status": "degraded_performance",
-              "new_status": "degraded_performance"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "9kvbdz7v0129",
-          "status": "identified",
-          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel network subscribers in Nigeria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available.",
-          "incident_id": "h15xwj648p3d",
-          "created_at": "2026-12-07T04:45:01.726-08:00",
-          "updated_at": "2026-12-07T04:45:01.726-08:00",
-          "display_at": "2026-12-07T04:45:01.726-08:00",
-          "affected_components": [
-            {
-              "code": "9z5gsqyjs4rl",
-              "name": "CARRIER NETWORK Middle East & Africa - SMS, Middle East & Africa",
-              "old_status": "degraded_performance",
-              "new_status": "degraded_performance"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "ylq4tgsh85qy",
-          "status": "identified",
-          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel network subscribers in Nigeria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available.",
-          "incident_id": "h15xwj648p3d",
-          "created_at": "2026-12-07T03:44:36.585-08:00",
-          "updated_at": "2026-12-07T03:44:36.585-08:00",
-          "display_at": "2026-12-07T03:44:36.585-08:00",
-          "affected_components": [
-            {
-              "code": "9z5gsqyjs4rl",
-              "name": "CARRIER NETWORK Middle East & Africa - SMS, Middle East & Africa",
-              "old_status": "degraded_performance",
-              "new_status": "degraded_performance"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "7dq5tshsb1yz",
-          "status": "investigating",
-          "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel network subscribers in Nigeria. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available.",
-          "incident_id": "h15xwj648p3d",
-          "created_at": "2026-12-07T03:42:22.675-08:00",
-          "updated_at": "2026-12-07T03:42:22.675-08:00",
-          "display_at": "2026-12-07T03:42:22.675-08:00",
-          "affected_components": [
-            {
-              "code": "9z5gsqyjs4rl",
-              "name": "CARRIER NETWORK Middle East & Africa - SMS, Middle East & Africa",
-              "old_status": "operational",
-              "new_status": "degraded_performance"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        }
-      ],
-      "components": [
-        {
-          "id": "9z5gsqyjs4rl",
-          "name": "SMS, Middle East & Africa",
-          "status": "operational",
-          "created_at": "2023-03-23T22:59:03.032-07:00",
-          "updated_at": "2026-12-07T07:28:26.480-08:00",
-          "position": 2,
-          "description": null,
-          "showcase": false,
-          "start_date": "2023-03-23",
-          "group_id": "0d2nn09nwf3w",
           "page_id": "gpkpyklzq55q",
           "group": false,
           "only_show_if_degraded": false
@@ -2014,9 +2054,9 @@
         {
           "id": "llgdln3dcs6p",
           "name": "SMS, Europe",
-          "status": "operational",
+          "status": "under_maintenance",
           "created_at": "2019-01-10T08:53:50.789-08:00",
-          "updated_at": "2026-12-07T04:27:54.152-08:00",
+          "updated_at": "2026-12-07T10:20:07.275-08:00",
           "position": 1,
           "description": null,
           "showcase": false,
@@ -2147,9 +2187,9 @@
         {
           "id": "llgdln3dcs6p",
           "name": "SMS, Europe",
-          "status": "operational",
+          "status": "under_maintenance",
           "created_at": "2019-01-10T08:53:50.789-08:00",
-          "updated_at": "2026-12-07T04:27:54.152-08:00",
+          "updated_at": "2026-12-07T10:20:07.275-08:00",
           "position": 1,
           "description": null,
           "showcase": false,
@@ -2573,9 +2613,9 @@
         {
           "id": "llgdln3dcs6p",
           "name": "SMS, Europe",
-          "status": "operational",
+          "status": "under_maintenance",
           "created_at": "2019-01-10T08:53:50.789-08:00",
-          "updated_at": "2026-12-07T04:27:54.152-08:00",
+          "updated_at": "2026-12-07T10:20:07.275-08:00",
           "position": 1,
           "description": null,
           "showcase": false,
@@ -2806,9 +2846,9 @@
         {
           "id": "llgdln3dcs6p",
           "name": "SMS, Europe",
-          "status": "operational",
+          "status": "under_maintenance",
           "created_at": "2019-01-10T08:53:50.789-08:00",
-          "updated_at": "2026-12-07T04:27:54.152-08:00",
+          "updated_at": "2026-12-07T10:20:07.275-08:00",
           "position": 1,
           "description": null,
           "showcase": false,
@@ -4271,9 +4311,9 @@
         {
           "id": "llgdln3dcs6p",
           "name": "SMS, Europe",
-          "status": "operational",
+          "status": "under_maintenance",
           "created_at": "2019-01-10T08:53:50.789-08:00",
-          "updated_at": "2026-12-07T04:27:54.152-08:00",
+          "updated_at": "2026-12-07T10:20:07.275-08:00",
           "position": 1,
           "description": null,
           "showcase": false,
@@ -4866,9 +4906,9 @@
         {
           "id": "llgdln3dcs6p",
           "name": "SMS, Europe",
-          "status": "operational",
+          "status": "under_maintenance",
           "created_at": "2019-01-10T08:53:50.789-08:00",
-          "updated_at": "2026-12-07T04:27:54.152-08:00",
+          "updated_at": "2026-12-07T10:20:07.275-08:00",
           "position": 1,
           "description": null,
           "showcase": false,
@@ -5192,9 +5232,9 @@
         {
           "id": "llgdln3dcs6p",
           "name": "SMS, Europe",
-          "status": "operational",
+          "status": "under_maintenance",
           "created_at": "2019-01-10T08:53:50.789-08:00",
-          "updated_at": "2026-12-07T04:27:54.152-08:00",
+          "updated_at": "2026-12-07T10:20:07.275-08:00",
           "position": 1,
           "description": null,
           "showcase": false,
@@ -5738,9 +5778,9 @@
         {
           "id": "8qjql0kqnd33",
           "name": "SMS, APAC",
-          "status": "operational",
+          "status": "under_maintenance",
           "created_at": "2019-01-10T08:53:31.990-08:00",
-          "updated_at": "2026-12-07T06:13:04.742-08:00",
+          "updated_at": "2026-12-07T10:30:07.394-08:00",
           "position": 2,
           "description": null,
           "showcase": false,
@@ -8348,9 +8388,9 @@
         {
           "id": "llgdln3dcs6p",
           "name": "SMS, Europe",
-          "status": "operational",
+          "status": "under_maintenance",
           "created_at": "2019-01-10T08:53:50.789-08:00",
-          "updated_at": "2026-12-07T04:27:54.152-08:00",
+          "updated_at": "2026-12-07T10:20:07.275-08:00",
           "position": 1,
           "description": null,
           "showcase": false,

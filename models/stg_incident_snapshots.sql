@@ -11,5 +11,6 @@ select
     i.impact                                                  as impact,
     i.created_at::timestamp                                   as created_at,
     i.updated_at::timestamp                                   as updated_at,
-    i.resolved_at::timestamp                                  as resolved_at
+    i.resolved_at::timestamp                                  as resolved_at,
+    i.started_at::timestamp                                   as started_at
 from files

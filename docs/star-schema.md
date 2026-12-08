@@ -1,0 +1,38 @@
+# Star schema
+
+```mermaid
+erDiagram
+    dim_vendor ||--o{ fct_incident : vendor_key
+    dim_impact ||--o{ fct_incident : impact_key
+    dim_date ||--o{ fct_incident : created_date_key
+    dim_date ||--o{ fct_incident : resolved_date_key
+
+    fct_incident {
+        string incident_id
+        int vendor_key
+        int created_date_key
+        int resolved_date_key
+        int impact_key
+        string name
+        string status
+        float hours_to_resolve
+        int update_count
+    }
+    dim_vendor {
+        int vendor_key
+        string vendor_name
+    }
+    dim_date {
+        int date_key
+        date date
+        int year
+        int month
+        string weekday
+    }
+    dim_impact {
+        int impact_key
+        string impact
+    }
+```
+
+Grain: one row per incident at one vendor, latest version.

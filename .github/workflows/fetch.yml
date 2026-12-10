@@ -22,6 +22,8 @@ jobs:
       - name: Fetch all vendors
         run: python src/fetch.py
       - name: Build models
+      - name: Quality checks
+        run: python src/checks.py
         run: python src/build.py
       - name: Commit new snapshots
         if: ${{ !cancelled() }}

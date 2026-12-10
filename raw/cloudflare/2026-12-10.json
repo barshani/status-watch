@@ -4,22 +4,165 @@
     "name": "Cloudflare Status",
     "url": "https://www.cloudflarestatus.com",
     "time_zone": "Etc/UTC",
-    "updated_at": "2026-12-10T14:10:57.948Z"
+    "updated_at": "2026-12-10T19:18:57.923Z"
   },
   "incidents": [
     {
-      "id": "xgmf2gi54roi",
-      "name": "SSL Certificate Provisioning Delays",
+      "id": "fcxza02y1yhq",
+      "name": "Increased HTTP Errors in a few locations in the Middle East and Africa",
       "status": "identified",
-      "created_at": "2026-12-10T11:53:04.238Z",
-      "updated_at": "2026-12-10T12:42:43.909Z",
+      "created_at": "2026-12-10T14:57:27.599Z",
+      "updated_at": "2026-12-10T18:07:37.418Z",
       "monitoring_at": null,
       "resolved_at": null,
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq",
+      "started_at": "2026-12-10T14:57:27.599Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "5wb25f4vnuc2",
+          "status": "identified",
+          "body": "We are continuing to work on a fix for the issue.",
+          "incident_id": "fcxza02y1yhq",
+          "created_at": "2026-12-10T16:48:03.356Z",
+          "updated_at": "2026-12-10T16:48:03.356Z",
+          "display_at": "2026-12-10T16:48:03.356Z",
+          "affected_components": [
+            {
+              "code": "rq86nd41r4t4",
+              "name": "Africa - Lagos, Nigeria - (LOS)",
+              "old_status": "under_maintenance",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "nxdg2bbkf525",
+              "name": "Africa - Abidjan, C\u00f4te d\u2019Ivoire - (ABJ)",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "wwbec91t9c8j",
+          "status": "identified",
+          "body": "Cloudflare identified an issue that caused an increased level of HTTP errors in Beirut, Lebanon (BEY), Luanda, Angola (LAD), and Lagos, Nigeria (LOS) between 14:13 and 15:40 UTC on December 10, 2026. During this time, customers may have experienced HTTP errors.",
+          "incident_id": "fcxza02y1yhq",
+          "created_at": "2026-12-10T14:57:27.599Z",
+          "updated_at": "2026-12-10T16:41:56.845Z",
+          "display_at": "2026-12-10T14:57:27.599Z",
+          "affected_components": [
+            {
+              "code": "xpjxwz2x742k",
+              "name": "Middle East - Beirut, Lebanon - (BEY)",
+              "old_status": "under_maintenance",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "fs644clrg00l",
+              "name": "Africa - Luanda, Angola - (LAD)",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "xpjxwz2x742k",
+          "name": "Beirut, Lebanon - (BEY)",
+          "status": "degraded_performance",
+          "created_at": "2018-02-08T11:33:14.000Z",
+          "updated_at": "2026-12-10T17:09:20.696Z",
+          "position": 6,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "m3639x4txd08",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "rq86nd41r4t4",
+          "name": "Lagos, Nigeria - (LOS)",
+          "status": "degraded_performance",
+          "created_at": "2018-10-31T23:12:02.000Z",
+          "updated_at": "2026-12-10T18:07:37.418Z",
+          "position": 15,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "00gpj4s37mz4",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "fs644clrg00l",
+          "name": "Luanda, Angola - (LAD)",
+          "status": "degraded_performance",
+          "created_at": "2016-09-19T04:46:37.000Z",
+          "updated_at": "2026-12-10T16:07:16.017Z",
+          "position": 16,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "00gpj4s37mz4",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "nxdg2bbkf525",
+          "name": "Abidjan, C\u00f4te d\u2019Ivoire - (ABJ)",
+          "status": "degraded_performance",
+          "created_at": "2024-06-20T16:45:08.000Z",
+          "updated_at": "2026-12-10T18:07:37.418Z",
+          "position": 29,
+          "description": null,
+          "showcase": false,
+          "start_date": "2024-06-20",
+          "group_id": "00gpj4s37mz4",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "xgmf2gi54roi",
+      "name": "SSL Certificate Provisioning Delays",
+      "status": "resolved",
+      "created_at": "2026-12-10T11:53:04.238Z",
+      "updated_at": "2026-12-10T16:33:45.421Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-10T16:33:45.421Z",
       "impact": "minor",
       "shortlink": "https://www.cloudflarestatus.com/incidents/xgmf2gi54roi",
       "started_at": "2026-12-10T11:53:04.236Z",
       "page_id": "yh6f0r4529hb",
       "incident_updates": [
+        {
+          "id": "vuqtg7sh1mi0",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "xgmf2gi54roi",
+          "created_at": "2026-12-10T16:33:45.421Z",
+          "updated_at": "2026-12-10T16:33:45.421Z",
+          "display_at": "2026-12-10T16:33:45.421Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
         {
           "id": "qo99f1r791tc",
           "status": "identified",
@@ -54,23 +197,7 @@
           "tweet_id": null
         }
       ],
-      "components": [
-        {
-          "id": "cghykwlwsmn5",
-          "name": "SSL Certificate Provisioning",
-          "status": "degraded_performance",
-          "created_at": "2016-03-17T15:27:39.000Z",
-          "updated_at": "2026-12-10T11:53:04.238Z",
-          "position": 1,
-          "description": "Provisioning service for edge certificates like Universal and Advanced SSL",
-          "showcase": false,
-          "start_date": null,
-          "group_id": "1km35smx8p41",
-          "page_id": "yh6f0r4529hb",
-          "group": false,
-          "only_show_if_degraded": false
-        }
-      ],
+      "components": [],
       "reminder_intervals": null
     },
     {
@@ -165,6 +292,59 @@
           "description": null,
           "showcase": false,
           "start_date": "2021-04-16",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "q0xt1rlnok88",
+      "name": "Temporary disruption in logpush delivery",
+      "status": "resolved",
+      "created_at": "2026-12-10T17:22:31.139Z",
+      "updated_at": "2026-12-10T17:22:48.577Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-09T21:20:00.000Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/q0xt1rlnok88",
+      "started_at": "2026-12-09T20:40:00.000Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "x9zbqqkda2cx",
+          "status": "resolved",
+          "body": "Logpush delivery to some destinations were delayed for 40 minutes between 20:40 UTC and 21:20 UTC on 9th December.",
+          "incident_id": "q0xt1rlnok88",
+          "created_at": "2026-12-10T17:22:31.139Z",
+          "updated_at": "2026-12-10T17:22:31.139Z",
+          "display_at": "2026-12-09T21:20:00.000Z",
+          "affected_components": [
+            {
+              "code": "k0mgxrls5y1b",
+              "name": "Analytics & Observability - Logs",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "k0mgxrls5y1b",
+          "name": "Logs",
+          "status": "operational",
+          "created_at": "2016-03-20T18:49:07.000Z",
+          "updated_at": "2026-12-10T17:22:31.139Z",
+          "position": 3,
+          "description": "Enterprise Logpull and Logpush services",
+          "showcase": false,
+          "start_date": null,
           "group_id": "1km35smx8p41",
           "page_id": "yh6f0r4529hb",
           "group": false,
@@ -572,7 +752,7 @@
           "name": "Karachi, Pakistan - (KHI)",
           "status": "operational",
           "created_at": "2018-12-04T16:17:59.000Z",
-          "updated_at": "2026-12-09T23:19:20.419Z",
+          "updated_at": "2026-12-10T17:08:50.422Z",
           "position": 35,
           "description": null,
           "showcase": false,
@@ -685,21 +865,6 @@
           "only_show_if_degraded": false
         },
         {
-          "id": "2cwyccg7b7xb",
-          "name": "Artifacts",
-          "status": "operational",
-          "created_at": "2026-07-16T17:07:32.000Z",
-          "updated_at": "2026-12-09T01:17:51.503Z",
-          "position": 3,
-          "description": null,
-          "showcase": false,
-          "start_date": "2026-07-16",
-          "group_id": "1km35smx8p41",
-          "page_id": "yh6f0r4529hb",
-          "group": false,
-          "only_show_if_degraded": false
-        },
-        {
           "id": "c9mqrzw6nzvg",
           "name": "AI Search",
           "status": "operational",
@@ -709,6 +874,21 @@
           "description": null,
           "showcase": false,
           "start_date": "2026-02-13",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "2cwyccg7b7xb",
+          "name": "Artifacts",
+          "status": "operational",
+          "created_at": "2026-07-16T17:07:32.000Z",
+          "updated_at": "2026-12-09T01:17:51.503Z",
+          "position": 3,
+          "description": null,
+          "showcase": false,
+          "start_date": "2026-07-16",
           "group_id": "1km35smx8p41",
           "page_id": "yh6f0r4529hb",
           "group": false,
@@ -3895,7 +4075,7 @@
           "name": "S\u00e3o Paulo, Brazil - (GRU)",
           "status": "under_maintenance",
           "created_at": "2014-10-27T21:45:14.000Z",
-          "updated_at": "2026-12-10T07:00:15.391Z",
+          "updated_at": "2026-12-10T16:00:22.136Z",
           "position": 43,
           "description": null,
           "showcase": false,
@@ -4056,164 +4236,6 @@
           "description": "Application programming interface (API) for customers to read and write their configurations at https://api.cloudflare.com",
           "showcase": false,
           "start_date": null,
-          "group_id": "1km35smx8p41",
-          "page_id": "yh6f0r4529hb",
-          "group": false,
-          "only_show_if_degraded": false
-        }
-      ],
-      "reminder_intervals": null
-    },
-    {
-      "id": "filussqshtfq",
-      "name": "AI Gateway \u2013 Elevated errors for Gemini 4 models using Unified Billing",
-      "status": "resolved",
-      "created_at": "2026-11-26T14:19:51.141Z",
-      "updated_at": "2026-11-26T18:07:04.835Z",
-      "monitoring_at": null,
-      "resolved_at": "2026-11-26T18:07:04.835Z",
-      "impact": "minor",
-      "shortlink": "https://www.cloudflarestatus.com/incidents/filussqshtfq",
-      "started_at": "2026-11-26T14:19:51.141Z",
-      "page_id": "yh6f0r4529hb",
-      "incident_updates": [
-        {
-          "id": "7cgvuee854gs",
-          "status": "resolved",
-          "body": "This incident has been resolved.",
-          "incident_id": "filussqshtfq",
-          "created_at": "2026-11-26T18:07:04.835Z",
-          "updated_at": "2026-11-26T18:07:04.835Z",
-          "display_at": "2026-11-26T18:07:04.835Z",
-          "affected_components": null,
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "31vqsjbxphof",
-          "status": "monitoring",
-          "body": "A fix has been implemented and we are monitoring the results.",
-          "incident_id": "filussqshtfq",
-          "created_at": "2026-11-26T16:39:49.166Z",
-          "updated_at": "2026-11-26T16:39:49.166Z",
-          "display_at": "2026-11-26T16:39:49.166Z",
-          "affected_components": null,
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "vlj91kzfwb16",
-          "status": "identified",
-          "body": "The issue has been identified and a fix is being implemented.",
-          "incident_id": "filussqshtfq",
-          "created_at": "2026-11-26T15:36:40.346Z",
-          "updated_at": "2026-11-26T15:36:40.346Z",
-          "display_at": "2026-11-26T15:36:40.346Z",
-          "affected_components": null,
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "biryz3g33ovm",
-          "status": "investigating",
-          "body": "Cloudflare is investigating elevated errors affecting AI Gateway requests to Gemini 4 models (gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon) routed through Google Vertex AI with Unified Billing. We are working to understand the full impact and mitigate this problem. More updates to follow shortly.",
-          "incident_id": "filussqshtfq",
-          "created_at": "2026-11-26T14:19:51.141Z",
-          "updated_at": "2026-11-26T14:19:51.141Z",
-          "display_at": "2026-11-26T14:19:51.141Z",
-          "affected_components": [
-            {
-              "code": "0311l882p558",
-              "name": "AI - AI Gateway",
-              "old_status": "operational",
-              "new_status": "degraded_performance"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        }
-      ],
-      "components": [
-        {
-          "id": "0311l882p558",
-          "name": "AI Gateway",
-          "status": "operational",
-          "created_at": "2024-05-31T09:52:06.000Z",
-          "updated_at": "2026-11-26T18:07:04.835Z",
-          "position": 2,
-          "description": "Cloudflare\u2019s AI Gateway allows you to gain visibility and control over your AI apps.",
-          "showcase": false,
-          "start_date": "2024-05-31",
-          "group_id": "1km35smx8p41",
-          "page_id": "yh6f0r4529hb",
-          "group": false,
-          "only_show_if_degraded": false
-        }
-      ],
-      "reminder_intervals": null
-    },
-    {
-      "id": "6crqy1zulybd",
-      "name": "Workers AI - Deepseek Flash increased errors",
-      "status": "resolved",
-      "created_at": "2026-11-26T14:41:21.826Z",
-      "updated_at": "2026-11-26T14:42:37.764Z",
-      "monitoring_at": null,
-      "resolved_at": "2026-11-26T14:42:37.764Z",
-      "impact": "minor",
-      "shortlink": "https://www.cloudflarestatus.com/incidents/6crqy1zulybd",
-      "started_at": "2026-11-26T14:41:21.826Z",
-      "page_id": "yh6f0r4529hb",
-      "incident_updates": [
-        {
-          "id": "7hqd4q4roqme",
-          "status": "resolved",
-          "body": "This incident has been resolved.",
-          "incident_id": "6crqy1zulybd",
-          "created_at": "2026-11-26T14:42:37.764Z",
-          "updated_at": "2026-11-26T14:42:37.764Z",
-          "display_at": "2026-11-26T14:42:37.764Z",
-          "affected_components": null,
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "psgfbxomyh36",
-          "status": "investigating",
-          "body": "Cloudflare is investigating an increased amount of errors from Deepseek Flash on Workers AI.",
-          "incident_id": "6crqy1zulybd",
-          "created_at": "2026-11-26T14:41:21.826Z",
-          "updated_at": "2026-11-26T14:41:21.826Z",
-          "display_at": "2026-11-26T14:41:21.826Z",
-          "affected_components": [
-            {
-              "code": "zvm7mqn92xzc",
-              "name": "AI - Workers AI",
-              "old_status": "operational",
-              "new_status": "degraded_performance"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        }
-      ],
-      "components": [
-        {
-          "id": "zvm7mqn92xzc",
-          "name": "Workers AI",
-          "status": "operational",
-          "created_at": "2024-02-14T15:05:51.000Z",
-          "updated_at": "2026-11-29T03:24:47.547Z",
-          "position": 1,
-          "description": "Workers AI allows you to run machine learning models, on the Cloudflare network, from your own code \u2013 whether that be from Workers, Pages, or anywhere via REST API.",
-          "showcase": false,
-          "start_date": "2024-02-14",
           "group_id": "1km35smx8p41",
           "page_id": "yh6f0r4529hb",
           "group": false,

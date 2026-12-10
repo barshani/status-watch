@@ -13,7 +13,8 @@ MODELS = [
     "stg_incident_updates",
     "dim_vendor",
     "fct_incident",
-    "dim_impact"
+    "dim_impact",
+    "dim_date"
 ]
 
 def build(db_path="warehouse.duckdb", models_dir="models"):

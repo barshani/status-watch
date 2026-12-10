@@ -49,6 +49,8 @@ so the files survive after the container is removed.
 2. Some vendors have a resolved time before the start. Those durations are left empty.
 3. SendGrid and Twilio probably share one status page, so the same incidents
    may be stored twice.
+4. Status history comes from incident updates only. For about 12 incidents the last update is not "resolved" 
+   even though the vendor set resolved_at, so use resolved_at to decide if an incident is closed.
 
 ## Status
 

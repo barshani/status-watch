@@ -11,10 +11,12 @@ MODELS = [
     "stg_incidents",
     "stg_incident_update_snapshots",
     "stg_incident_updates",
+    "stg_incident_components",
     "dim_vendor",
     "fct_incident",
     "dim_impact",
-    "dim_date"
+    "dim_date",
+    "dim_component"
 ]
 
 def build(db_path="warehouse.duckdb", models_dir="models"):

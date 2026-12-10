@@ -13,10 +13,13 @@ a schedule with GitHub Actions, and can also run in Docker.
    The API only returns the latest 50 incidents, so these files are the history.
 3. **Models**: SQL files in `models/` turn the raw JSON into staging tables (the
    latest version of each incident and each update), then into a star schema:
-   `dim_vendor` and `fct_incident`. See [docs/star-schema.md](docs/star-schema.md).
+   `dim_vendor`, `dim_date`, `dim_impact`, `dim_component`, `fct_incident`,
+   a bridge table between incidents and components, and a status history
+   table. See [docs/star-schema.md](docs/star-schema.md).
 4. **Build**: `src/build.py` runs the models in order and creates `warehouse.duckdb`.
-5. **Schedule**: a GitHub Actions workflow runs steps 1 to 4 every day and commits
-   only the new raw snapshot to the repo. `warehouse.duckdb` is rebuilt each time.
+5. **Schedule**: a GitHub Actions workflow runs fetch, build and the quality
+   checks every day, then commits only the new raw snapshot to the repo.
+   `warehouse.duckdb` is rebuilt each time.
 
 ## How to run it
 
@@ -31,6 +34,13 @@ python src/build.py
 ```
 pytest
 ```
+## Data quality
+
+`src/checks.py` runs 6 checks after every build. Each one counts bad rows and
+must return 0: duplicate incidents, negative durations, bridge rows without an
+incident, incidents with more than one current status, duplicate components,
+and a newest snapshot older than 2 days. If any check fails, the script exits
+with code 1 and the daily run turns red. The raw snapshot is still saved.
 
 ## Docker
 
@@ -54,4 +64,4 @@ so the files survive after the container is removed.
 
 ## Status
 
-Work in progress. Next: `dim_date`, `dim_impact`, a status history table, and a report page.
+Working: daily fetch, star schema, quality checks. Next: a report page.

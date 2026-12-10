@@ -58,6 +58,6 @@ erDiagram
     fct_incident ||--o{ incident_status_history : "vendor + incident_id"
 ```
 
-Grain: one row per incident at one vendor, latest version.
-       one row per incident and component affected.
-       one row per status period of an incident (SCD Type 2: valid_from, valid_to).
+Grain: - `fct_incident`: one row per incident at one vendor, latest version.
+       - `bridge_incident_component`: one row per incident and component affected.
+       - `incident_status_history`: one row per status period of an incident (SCD Type 2: `valid_from`, `valid_to`).

@@ -33,6 +33,31 @@ erDiagram
         int impact_key
         string impact
     }
+        dim_component {
+        int component_key PK
+        string vendor
+        string component_id
+        string component_name
+    }
+    bridge_incident_component {
+        int vendor_key FK
+        string incident_id
+        int component_key FK
+    }
+    incident_status_history {
+        string vendor
+        string incident_id
+        string status
+        timestamp valid_from
+        timestamp valid_to
+        boolean is_current
+    }
+
+    fct_incident ||--o{ bridge_incident_component : "vendor_key + incident_id"
+    dim_component ||--o{ bridge_incident_component : "component_key"
+    fct_incident ||--o{ incident_status_history : "vendor + incident_id"
 ```
 
 Grain: one row per incident at one vendor, latest version.
+       one row per incident and component affected.
+       one row per status period of an incident (SCD Type 2: valid_from, valid_to).

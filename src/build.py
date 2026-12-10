@@ -16,7 +16,8 @@ MODELS = [
     "fct_incident",
     "dim_impact",
     "dim_date",
-    "dim_component"
+    "dim_component",
+    "bridge_incident_component"
 ]
 
 def build(db_path="warehouse.duckdb", models_dir="models"):

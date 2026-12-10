@@ -4,6 +4,7 @@ status-watch collects incident data from the public status pages of 18 cloud
 vendors every day. It keeps an untouched raw copy of each response, then
 cleans it into tables in DuckDB. The pipeline is tested with pytest, runs on
 a schedule with GitHub Actions, and can also run in Docker.
+**Live report:** https://barshani.github.io/status-watch/
 
 ## How it works
 
@@ -64,4 +65,4 @@ so the files survive after the container is removed.
 
 ## Status
 
-Working: daily fetch, star schema, quality checks. Next: a report page.
+Working: daily fetch, star schema, quality checks and a live report page.

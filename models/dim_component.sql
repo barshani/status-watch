@@ -1,6 +1,6 @@
 with ranked as (
                 select *,
-                       row_number() over (partition by vendor, component_id, component_name order by snapshot_date desc) as rnk
+                       row_number() over (partition by vendor, component_id order by snapshot_date desc) as rnk
                 from stg_incident_components
             ),
             latest as (

@@ -4,7 +4,7 @@
     "name": "Box",
     "url": "https://status.box.com",
     "time_zone": "America/Los_Angeles",
-    "updated_at": "2026-12-15T15:57:23.209-08:00"
+    "updated_at": "2026-12-16T07:24:12.669-08:00"
   },
   "incidents": [
     {
@@ -165,10 +165,10 @@
     },
     {
       "id": "z4z29n5t7wkr",
-      "name": "[Medium] Issues with Box for Office",
+      "name": "[Medium] Issues with Microsoft Office integrations, Notes and JWT logins",
       "status": "resolved",
       "created_at": "2026-12-13T09:49:29.676-08:00",
-      "updated_at": "2026-12-13T20:50:45.709-08:00",
+      "updated_at": "2026-12-16T02:25:20.624-08:00",
       "monitoring_at": "2026-12-13T20:21:48.899-08:00",
       "resolved_at": "2026-12-13T20:50:45.685-08:00",
       "impact": "major",

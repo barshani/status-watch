@@ -4,22 +4,102 @@
     "name": "Twilio",
     "url": "https://status.twilio.com",
     "time_zone": "America/Los_Angeles",
-    "updated_at": "2026-12-15T17:18:25.616-08:00"
+    "updated_at": "2026-12-16T08:00:21.208-08:00"
   },
   "incidents": [
     {
       "id": "9lythkzxljb3",
       "name": "SMS Delivery Delays from a Subset of Twilio Phone Numbers to Brisanet Brazil",
-      "status": "identified",
+      "status": "resolved",
       "created_at": "2026-12-15T15:38:33.854-08:00",
-      "updated_at": "2026-12-15T16:39:01.303-08:00",
-      "monitoring_at": null,
-      "resolved_at": null,
+      "updated_at": "2026-12-16T06:15:12.907-08:00",
+      "monitoring_at": "2026-12-15T18:49:22.526-08:00",
+      "resolved_at": "2026-12-16T06:15:12.876-08:00",
       "impact": "minor",
       "shortlink": "https://stspg.io/zcy1880828x3",
       "started_at": "2026-12-15T15:38:33.842-08:00",
       "page_id": "gpkpyklzq55q",
       "incident_updates": [
+        {
+          "id": "mf7nb3l0hwkj",
+          "status": "resolved",
+          "body": "The incident has been resolved and SMS delivery from a subset of Twilio Phone Numbers to Brisanet network subscribers in Brazil is operating normally.",
+          "incident_id": "9lythkzxljb3",
+          "created_at": "2026-12-16T06:15:12.876-08:00",
+          "updated_at": "2026-12-16T06:15:12.876-08:00",
+          "display_at": "2026-12-16T06:15:12.876-08:00",
+          "affected_components": [
+            {
+              "code": "42zx9w2kmtvf",
+              "name": "CARRIER NETWORK Americas - SMS, Latin America",
+              "old_status": "operational",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "m0c472xn4d2d",
+          "status": "monitoring",
+          "body": "We have observed a recovery in SMS delivery from a subset of Twilio Phone Numbers to Brisanet network subscribers in Brazil and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
+          "incident_id": "9lythkzxljb3",
+          "created_at": "2026-12-16T01:03:47.420-08:00",
+          "updated_at": "2026-12-16T01:03:47.420-08:00",
+          "display_at": "2026-12-16T01:03:47.420-08:00",
+          "affected_components": [
+            {
+              "code": "42zx9w2kmtvf",
+              "name": "CARRIER NETWORK Americas - SMS, Latin America",
+              "old_status": "operational",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "ghw1rg88rtq4",
+          "status": "monitoring",
+          "body": "We have observed a recovery in SMS delivery from a subset of Twilio Phone Numbers to Brisanet network subscribers in Brazil and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
+          "incident_id": "9lythkzxljb3",
+          "created_at": "2026-12-15T21:02:54.279-08:00",
+          "updated_at": "2026-12-15T21:02:54.279-08:00",
+          "display_at": "2026-12-15T21:02:54.279-08:00",
+          "affected_components": [
+            {
+              "code": "42zx9w2kmtvf",
+              "name": "CARRIER NETWORK Americas - SMS, Latin America",
+              "old_status": "operational",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "bw7p3fzqhv84",
+          "status": "monitoring",
+          "body": "We have observed a recovery in SMS delivery from a subset of Twilio Phone Numbers to Brisanet network subscribers in Brazil and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+          "incident_id": "9lythkzxljb3",
+          "created_at": "2026-12-15T18:49:22.526-08:00",
+          "updated_at": "2026-12-15T18:49:22.526-08:00",
+          "display_at": "2026-12-15T18:49:22.526-08:00",
+          "affected_components": [
+            {
+              "code": "42zx9w2kmtvf",
+              "name": "CARRIER NETWORK Americas - SMS, Latin America",
+              "old_status": "degraded_performance",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
         {
           "id": "3hvr3h3y04kk",
           "status": "identified",
@@ -65,14 +145,225 @@
         {
           "id": "42zx9w2kmtvf",
           "name": "SMS, Latin America",
-          "status": "degraded_performance",
+          "status": "operational",
           "created_at": "2019-01-10T08:53:08.618-08:00",
-          "updated_at": "2026-12-15T15:38:33.907-08:00",
+          "updated_at": "2026-12-15T18:49:22.479-08:00",
           "position": 9,
           "description": null,
           "showcase": false,
           "start_date": null,
           "group_id": "9bs2tb1dnqhl",
+          "page_id": "gpkpyklzq55q",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "y3wvc1cv27rv",
+      "name": "Email Event Webhook Delays and Expirations",
+      "status": "resolved",
+      "created_at": "2026-12-14T14:26:27.716-08:00",
+      "updated_at": "2026-12-16T00:07:00.792-08:00",
+      "monitoring_at": "2026-12-15T22:46:35.736-08:00",
+      "resolved_at": "2026-12-16T00:07:00.759-08:00",
+      "impact": "minor",
+      "shortlink": "https://stspg.io/d000jmrv6mqf",
+      "started_at": "2026-12-14T14:26:27.706-08:00",
+      "page_id": "gpkpyklzq55q",
+      "incident_updates": [
+        {
+          "id": "j12gd7z5013v",
+          "status": "resolved",
+          "body": "Email event webhooks are fully recovered. For webhook posts that expired during the impact window, customers may request a data export for a limited timeframe through Support.",
+          "incident_id": "y3wvc1cv27rv",
+          "created_at": "2026-12-16T00:07:00.759-08:00",
+          "updated_at": "2026-12-16T00:07:00.759-08:00",
+          "display_at": "2026-12-16T00:07:00.759-08:00",
+          "affected_components": [
+            {
+              "code": "7vctcn0bhhn2",
+              "name": "WEBHOOKS US - Event Webhooks",
+              "old_status": "operational",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "gd0jcppr04cy",
+          "status": "monitoring",
+          "body": "We have observed the recovery of event webhook. For webhook posts that expired during the impact window, customers may request a data export for a limited timeframe through Support. We will provide another update in 2 hours or as soon as more information becomes available.",
+          "incident_id": "y3wvc1cv27rv",
+          "created_at": "2026-12-15T22:46:35.736-08:00",
+          "updated_at": "2026-12-15T22:46:35.736-08:00",
+          "display_at": "2026-12-15T22:46:35.736-08:00",
+          "affected_components": [
+            {
+              "code": "7vctcn0bhhn2",
+              "name": "WEBHOOKS US - Event Webhooks",
+              "old_status": "degraded_performance",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "mcphmtc100cw",
+          "status": "identified",
+          "body": "We have identified the issue of delayed or expired Event Webhook posts for some customers with shared destination endpoints. Some webhook posts may continue to arrive later than expected while we work toward a complete fix. As a workaround, customers may contact Support to request an export of affected events for a limited time. We will provide another update in 8 hours or as soon as more information becomes available.",
+          "incident_id": "y3wvc1cv27rv",
+          "created_at": "2026-12-15T17:21:58.592-08:00",
+          "updated_at": "2026-12-15T17:21:58.592-08:00",
+          "display_at": "2026-12-15T17:21:58.592-08:00",
+          "affected_components": [
+            {
+              "code": "7vctcn0bhhn2",
+              "name": "WEBHOOKS US - Event Webhooks",
+              "old_status": "degraded_performance",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "y1gsvlsd3pp4",
+          "status": "identified",
+          "body": "We have identified the issue of delayed or expired Event Webhook posts for customers with shared destination endpoints. Some webhook posts may continue to arrive later than expected while we work toward a complete fix. As a workaround, affected customers may contact Support to request an export of event data for a limited timeframe. We will provide another update in 4 hours or as soon as more information becomes available.",
+          "incident_id": "y3wvc1cv27rv",
+          "created_at": "2026-12-15T13:02:45.868-08:00",
+          "updated_at": "2026-12-15T13:02:45.868-08:00",
+          "display_at": "2026-12-15T13:02:45.868-08:00",
+          "affected_components": [
+            {
+              "code": "7vctcn0bhhn2",
+              "name": "WEBHOOKS US - Event Webhooks",
+              "old_status": "degraded_performance",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "hm0j36t12trt",
+          "status": "identified",
+          "body": "We have mitigated the Event Webhook expirations and resolved the majority of the delivery delays. We are continuing to work on the complete remediation. We will provide another update in 18 hours or as soon as more information becomes available.",
+          "incident_id": "y3wvc1cv27rv",
+          "created_at": "2026-12-14T17:57:44.168-08:00",
+          "updated_at": "2026-12-14T17:57:44.168-08:00",
+          "display_at": "2026-12-14T17:57:44.168-08:00",
+          "affected_components": [
+            {
+              "code": "7vctcn0bhhn2",
+              "name": "WEBHOOKS US - Event Webhooks",
+              "old_status": "degraded_performance",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "x0gg5l3yctl0",
+          "status": "identified",
+          "body": "We have identified the issue of delayed or expired Event Webhook posts for customers with shared destination endpoints. Most stuck webhooks are being attempted. We are working toward a complete fix. We will provide another update in 2 hours or as soon as more information becomes available.",
+          "incident_id": "y3wvc1cv27rv",
+          "created_at": "2026-12-14T16:33:28.623-08:00",
+          "updated_at": "2026-12-14T16:33:28.623-08:00",
+          "display_at": "2026-12-14T16:33:28.623-08:00",
+          "affected_components": [
+            {
+              "code": "7pyswrs5pfd6",
+              "name": "TWILIO EMAIL US East - Mailsend: Comms API",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "4yft4fgnwyfh",
+              "name": "MAIL SENDING US - API v3",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "dh4v9m99t24n",
+              "name": "MAIL SENDING US - SMTP",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "s4jspb6twnwk",
+              "name": "MAIL SENDING US - API v2",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "y2k5fz2q5r2g",
+          "status": "identified",
+          "body": "We have identified the issue of delayed or expired webhook posts for Event Notifications. Customers using shared destination endpoints may continue to experience delayed or missing event notifications. We will provide another update in 1 hour or as soon as more information becomes available.",
+          "incident_id": "y3wvc1cv27rv",
+          "created_at": "2026-12-14T14:47:44.214-08:00",
+          "updated_at": "2026-12-14T14:47:44.214-08:00",
+          "display_at": "2026-12-14T14:47:44.214-08:00",
+          "affected_components": [
+            {
+              "code": "7vctcn0bhhn2",
+              "name": "WEBHOOKS US - Event Webhooks",
+              "old_status": "degraded_performance",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "4ztf52sbn0d4",
+          "status": "investigating",
+          "body": "We are investigating an issue with Event Notifications. Users may experience delayed or missing webhook posts when using shared destination endpoints. We will provide another update in 1 hour or as soon as more information becomes available.",
+          "incident_id": "y3wvc1cv27rv",
+          "created_at": "2026-12-14T14:26:27.924-08:00",
+          "updated_at": "2026-12-14T14:26:27.924-08:00",
+          "display_at": "2026-12-14T14:26:27.924-08:00",
+          "affected_components": [
+            {
+              "code": "7vctcn0bhhn2",
+              "name": "WEBHOOKS US - Event Webhooks",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "7vctcn0bhhn2",
+          "name": "Event Webhooks",
+          "status": "operational",
+          "created_at": "2026-07-02T08:53:35.804-07:00",
+          "updated_at": "2026-12-15T22:46:35.689-08:00",
+          "position": 2,
+          "description": null,
+          "showcase": false,
+          "start_date": "2026-07-02",
+          "group_id": "qk6h2h9xyt0f",
           "page_id": "gpkpyklzq55q",
           "group": false,
           "only_show_if_degraded": false
@@ -115,7 +406,7 @@
       "name": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico",
       "status": "identified",
       "created_at": "2026-12-15T13:58:13.881-08:00",
-      "updated_at": "2026-12-15T17:18:25.505-08:00",
+      "updated_at": "2026-12-16T05:19:31.873-08:00",
       "monitoring_at": null,
       "resolved_at": null,
       "impact": "minor",
@@ -123,6 +414,46 @@
       "started_at": "2026-12-15T13:58:13.866-08:00",
       "page_id": "gpkpyklzq55q",
       "incident_updates": [
+        {
+          "id": "rdgp1rqlzcym",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call post dial delay from a subset of Twilio Phone Numbers to network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available.",
+          "incident_id": "4zqhgc4qwx9q",
+          "created_at": "2026-12-16T05:19:31.870-08:00",
+          "updated_at": "2026-12-16T05:19:31.870-08:00",
+          "display_at": "2026-12-16T05:19:31.870-08:00",
+          "affected_components": [
+            {
+              "code": "fbtv2g9t3z25",
+              "name": "CARRIER NETWORK Americas - Voice, Latin America",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "3rmcrtm4sjvv",
+          "status": "identified",
+          "body": "Twilio customers may be experiencing voice call post dial delay from a subset of Twilio Phone Numbers to network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available.",
+          "incident_id": "4zqhgc4qwx9q",
+          "created_at": "2026-12-15T21:18:53.768-08:00",
+          "updated_at": "2026-12-15T21:18:53.768-08:00",
+          "display_at": "2026-12-15T21:18:53.768-08:00",
+          "affected_components": [
+            {
+              "code": "fbtv2g9t3z25",
+              "name": "CARRIER NETWORK Americas - Voice, Latin America",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
         {
           "id": "365x157rtp6x",
           "status": "identified",
@@ -210,7 +541,7 @@
           "name": "Voice, Latin America",
           "status": "degraded_performance",
           "created_at": "2019-01-10T08:55:52.731-08:00",
-          "updated_at": "2026-12-15T17:18:25.436-08:00",
+          "updated_at": "2026-12-16T05:19:31.805-08:00",
           "position": 8,
           "description": null,
           "showcase": false,
@@ -1107,7 +1438,7 @@
           "name": "MMS Long Code, North America",
           "status": "operational",
           "created_at": "2019-01-10T08:51:50.330-08:00",
-          "updated_at": "2026-12-15T04:01:07.333-08:00",
+          "updated_at": "2026-12-16T05:00:08.303-08:00",
           "position": 2,
           "description": null,
           "showcase": false,
@@ -1140,7 +1471,7 @@
       "name": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
       "status": "monitoring",
       "created_at": "2026-12-15T09:03:11.979-08:00",
-      "updated_at": "2026-12-15T13:48:36.318-08:00",
+      "updated_at": "2026-12-16T01:56:10.404-08:00",
       "monitoring_at": "2026-12-15T11:46:57.770-08:00",
       "resolved_at": null,
       "impact": "minor",
@@ -1148,6 +1479,46 @@
       "started_at": "2026-12-15T09:03:11.970-08:00",
       "page_id": "gpkpyklzq55q",
       "incident_updates": [
+        {
+          "id": "rj3fjr7fmhym",
+          "status": "monitoring",
+          "body": "We have observed a recovery in voice calls from network subscribers in Portugal to a subset of Twilio Phone Numbers and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available.",
+          "incident_id": "7lw1kj3y849x",
+          "created_at": "2026-12-16T01:56:10.402-08:00",
+          "updated_at": "2026-12-16T01:56:10.402-08:00",
+          "display_at": "2026-12-16T01:56:10.402-08:00",
+          "affected_components": [
+            {
+              "code": "bnzggd37p61w",
+              "name": "CARRIER NETWORK Europe - Voice, Europe",
+              "old_status": "operational",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "t7b9gzs95jw0",
+          "status": "monitoring",
+          "body": "We have observed a recovery in voice calls from network subscribers in Portugal to a subset of Twilio Phone Numbers and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
+          "incident_id": "7lw1kj3y849x",
+          "created_at": "2026-12-15T17:54:36.534-08:00",
+          "updated_at": "2026-12-15T17:54:36.534-08:00",
+          "display_at": "2026-12-15T17:54:36.534-08:00",
+          "affected_components": [
+            {
+              "code": "bnzggd37p61w",
+              "name": "CARRIER NETWORK Europe - Voice, Europe",
+              "old_status": "operational",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
         {
           "id": "mlc1yzx97lxd",
           "status": "monitoring",
@@ -1386,9 +1757,9 @@
         {
           "id": "42zx9w2kmtvf",
           "name": "SMS, Latin America",
-          "status": "degraded_performance",
+          "status": "operational",
           "created_at": "2019-01-10T08:53:08.618-08:00",
-          "updated_at": "2026-12-15T15:38:33.907-08:00",
+          "updated_at": "2026-12-15T18:49:22.479-08:00",
           "position": 9,
           "description": null,
           "showcase": false,
@@ -1974,157 +2345,6 @@
       "reminder_intervals": null
     },
     {
-      "id": "y3wvc1cv27rv",
-      "name": "Event Webhook Delays or Expired",
-      "status": "identified",
-      "created_at": "2026-12-14T14:26:27.716-08:00",
-      "updated_at": "2026-12-15T13:02:45.872-08:00",
-      "monitoring_at": null,
-      "resolved_at": null,
-      "impact": "minor",
-      "shortlink": "https://stspg.io/d000jmrv6mqf",
-      "started_at": "2026-12-14T14:26:27.706-08:00",
-      "page_id": "gpkpyklzq55q",
-      "incident_updates": [
-        {
-          "id": "y1gsvlsd3pp4",
-          "status": "identified",
-          "body": "We have identified the issue of delayed or expired Event Webhook posts for customers with shared destination endpoints. Some webhook posts may continue to arrive later than expected while we work toward a complete fix. As a workaround, affected customers may contact Support to request an export of event data for a limited timeframe. We will provide another update in 4 hours or as soon as more information becomes available.",
-          "incident_id": "y3wvc1cv27rv",
-          "created_at": "2026-12-15T13:02:45.868-08:00",
-          "updated_at": "2026-12-15T13:02:45.868-08:00",
-          "display_at": "2026-12-15T13:02:45.868-08:00",
-          "affected_components": [
-            {
-              "code": "7vctcn0bhhn2",
-              "name": "WEBHOOKS US - Event Webhooks",
-              "old_status": "degraded_performance",
-              "new_status": "degraded_performance"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "hm0j36t12trt",
-          "status": "identified",
-          "body": "We have mitigated the Event Webhook expirations and resolved the majority of the delivery delays. We are continuing to work on the complete remediation. We will provide another update in 18 hours or as soon as more information becomes available.",
-          "incident_id": "y3wvc1cv27rv",
-          "created_at": "2026-12-14T17:57:44.168-08:00",
-          "updated_at": "2026-12-14T17:57:44.168-08:00",
-          "display_at": "2026-12-14T17:57:44.168-08:00",
-          "affected_components": [
-            {
-              "code": "7vctcn0bhhn2",
-              "name": "WEBHOOKS US - Event Webhooks",
-              "old_status": "degraded_performance",
-              "new_status": "degraded_performance"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "x0gg5l3yctl0",
-          "status": "identified",
-          "body": "We have identified the issue of delayed or expired Event Webhook posts for customers with shared destination endpoints. Most stuck webhooks are being attempted. We are working toward a complete fix. We will provide another update in 2 hours or as soon as more information becomes available.",
-          "incident_id": "y3wvc1cv27rv",
-          "created_at": "2026-12-14T16:33:28.623-08:00",
-          "updated_at": "2026-12-14T16:33:28.623-08:00",
-          "display_at": "2026-12-14T16:33:28.623-08:00",
-          "affected_components": [
-            {
-              "code": "7pyswrs5pfd6",
-              "name": "TWILIO EMAIL US East - Mailsend: Comms API",
-              "old_status": "operational",
-              "new_status": "degraded_performance"
-            },
-            {
-              "code": "4yft4fgnwyfh",
-              "name": "MAIL SENDING US - API v3",
-              "old_status": "operational",
-              "new_status": "degraded_performance"
-            },
-            {
-              "code": "dh4v9m99t24n",
-              "name": "MAIL SENDING US - SMTP",
-              "old_status": "operational",
-              "new_status": "degraded_performance"
-            },
-            {
-              "code": "s4jspb6twnwk",
-              "name": "MAIL SENDING US - API v2",
-              "old_status": "operational",
-              "new_status": "degraded_performance"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "y2k5fz2q5r2g",
-          "status": "identified",
-          "body": "We have identified the issue of delayed or expired webhook posts for Event Notifications. Customers using shared destination endpoints may continue to experience delayed or missing event notifications. We will provide another update in 1 hour or as soon as more information becomes available.",
-          "incident_id": "y3wvc1cv27rv",
-          "created_at": "2026-12-14T14:47:44.214-08:00",
-          "updated_at": "2026-12-14T14:47:44.214-08:00",
-          "display_at": "2026-12-14T14:47:44.214-08:00",
-          "affected_components": [
-            {
-              "code": "7vctcn0bhhn2",
-              "name": "WEBHOOKS US - Event Webhooks",
-              "old_status": "degraded_performance",
-              "new_status": "degraded_performance"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        },
-        {
-          "id": "4ztf52sbn0d4",
-          "status": "investigating",
-          "body": "We are investigating an issue with Event Notifications. Users may experience delayed or missing webhook posts when using shared destination endpoints. We will provide another update in 1 hour or as soon as more information becomes available.",
-          "incident_id": "y3wvc1cv27rv",
-          "created_at": "2026-12-14T14:26:27.924-08:00",
-          "updated_at": "2026-12-14T14:26:27.924-08:00",
-          "display_at": "2026-12-14T14:26:27.924-08:00",
-          "affected_components": [
-            {
-              "code": "7vctcn0bhhn2",
-              "name": "WEBHOOKS US - Event Webhooks",
-              "old_status": "operational",
-              "new_status": "degraded_performance"
-            }
-          ],
-          "deliver_notifications": true,
-          "custom_tweet": null,
-          "tweet_id": null
-        }
-      ],
-      "components": [
-        {
-          "id": "7vctcn0bhhn2",
-          "name": "Event Webhooks",
-          "status": "degraded_performance",
-          "created_at": "2026-07-02T08:53:35.804-07:00",
-          "updated_at": "2026-12-14T14:26:27.767-08:00",
-          "position": 2,
-          "description": null,
-          "showcase": false,
-          "start_date": "2026-07-02",
-          "group_id": "qk6h2h9xyt0f",
-          "page_id": "gpkpyklzq55q",
-          "group": false,
-          "only_show_if_degraded": false
-        }
-      ],
-      "reminder_intervals": null
-    },
-    {
       "id": "f5dl503czxw9",
       "name": "SMS Delivery Failures from Twilio to Crnogorski Telekom Montenegro",
       "status": "resolved",
@@ -2643,7 +2863,7 @@
       "name": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
       "status": "monitoring",
       "created_at": "2026-12-14T07:34:11.907-08:00",
-      "updated_at": "2026-12-15T15:57:11.494-08:00",
+      "updated_at": "2026-12-16T04:06:37.597-08:00",
       "monitoring_at": "2026-12-14T10:45:59.176-08:00",
       "resolved_at": null,
       "impact": "minor",
@@ -2651,6 +2871,46 @@
       "started_at": "2026-12-14T07:34:11.863-08:00",
       "page_id": "gpkpyklzq55q",
       "incident_updates": [
+        {
+          "id": "qyg2cbjxq6kc",
+          "status": "monitoring",
+          "body": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available.",
+          "incident_id": "g546y8dlg4rl",
+          "created_at": "2026-12-16T04:06:37.594-08:00",
+          "updated_at": "2026-12-16T04:06:37.594-08:00",
+          "display_at": "2026-12-16T04:06:37.594-08:00",
+          "affected_components": [
+            {
+              "code": "fbtv2g9t3z25",
+              "name": "CARRIER NETWORK Americas - Voice, Latin America",
+              "old_status": "degraded_performance",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "bc4sdqzq9sly",
+          "status": "monitoring",
+          "body": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
+          "incident_id": "g546y8dlg4rl",
+          "created_at": "2026-12-15T20:06:08.507-08:00",
+          "updated_at": "2026-12-15T20:06:08.507-08:00",
+          "display_at": "2026-12-15T20:06:08.507-08:00",
+          "affected_components": [
+            {
+              "code": "fbtv2g9t3z25",
+              "name": "CARRIER NETWORK Americas - Voice, Latin America",
+              "old_status": "degraded_performance",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
         {
           "id": "qrl9rls4rrfw",
           "status": "monitoring",
@@ -2858,7 +3118,7 @@
           "name": "Voice, Latin America",
           "status": "degraded_performance",
           "created_at": "2019-01-10T08:55:52.731-08:00",
-          "updated_at": "2026-12-15T17:18:25.436-08:00",
+          "updated_at": "2026-12-16T05:19:31.805-08:00",
           "position": 8,
           "description": null,
           "showcase": false,
@@ -4668,7 +4928,7 @@
           "name": "Voice, Latin America",
           "status": "degraded_performance",
           "created_at": "2019-01-10T08:55:52.731-08:00",
-          "updated_at": "2026-12-15T17:18:25.436-08:00",
+          "updated_at": "2026-12-16T05:19:31.805-08:00",
           "position": 8,
           "description": null,
           "showcase": false,
@@ -4861,7 +5121,7 @@
           "name": "SMS Short Code, North America",
           "status": "operational",
           "created_at": "2016-04-07T15:07:25.830-07:00",
-          "updated_at": "2026-12-15T04:01:07.388-08:00",
+          "updated_at": "2026-12-16T05:00:09.067-08:00",
           "position": 3,
           "description": null,
           "showcase": false,
@@ -5122,9 +5382,9 @@
         {
           "id": "42zx9w2kmtvf",
           "name": "SMS, Latin America",
-          "status": "degraded_performance",
+          "status": "operational",
           "created_at": "2019-01-10T08:53:08.618-08:00",
-          "updated_at": "2026-12-15T15:38:33.907-08:00",
+          "updated_at": "2026-12-15T18:49:22.479-08:00",
           "position": 9,
           "description": null,
           "showcase": false,
@@ -5237,7 +5497,7 @@
           "name": "SMS Short Code, North America",
           "status": "operational",
           "created_at": "2016-04-07T15:07:25.830-07:00",
-          "updated_at": "2026-12-15T04:01:07.388-08:00",
+          "updated_at": "2026-12-16T05:00:09.067-08:00",
           "position": 3,
           "description": null,
           "showcase": false,
@@ -5930,7 +6190,7 @@
           "name": "SMS Long Code, North America",
           "status": "operational",
           "created_at": "2019-01-10T08:24:19.107-08:00",
-          "updated_at": "2026-12-15T04:01:07.271-08:00",
+          "updated_at": "2026-12-16T05:00:07.615-08:00",
           "position": 1,
           "description": null,
           "showcase": false,
@@ -5945,7 +6205,7 @@
           "name": "SMS Short Code, North America",
           "status": "operational",
           "created_at": "2016-04-07T15:07:25.830-07:00",
-          "updated_at": "2026-12-15T04:01:07.388-08:00",
+          "updated_at": "2026-12-16T05:00:09.067-08:00",
           "position": 3,
           "description": null,
           "showcase": false,
@@ -6969,9 +7229,9 @@
         {
           "id": "42zx9w2kmtvf",
           "name": "SMS, Latin America",
-          "status": "degraded_performance",
+          "status": "operational",
           "created_at": "2019-01-10T08:53:08.618-08:00",
-          "updated_at": "2026-12-15T15:38:33.907-08:00",
+          "updated_at": "2026-12-15T18:49:22.479-08:00",
           "position": 9,
           "description": null,
           "showcase": false,
@@ -7680,9 +7940,9 @@
         {
           "id": "42zx9w2kmtvf",
           "name": "SMS, Latin America",
-          "status": "degraded_performance",
+          "status": "operational",
           "created_at": "2019-01-10T08:53:08.618-08:00",
-          "updated_at": "2026-12-15T15:38:33.907-08:00",
+          "updated_at": "2026-12-15T18:49:22.479-08:00",
           "position": 9,
           "description": null,
           "showcase": false,
@@ -8121,7 +8381,7 @@
           "name": "Voice, Latin America",
           "status": "degraded_performance",
           "created_at": "2019-01-10T08:55:52.731-08:00",
-          "updated_at": "2026-12-15T17:18:25.436-08:00",
+          "updated_at": "2026-12-16T05:19:31.805-08:00",
           "position": 8,
           "description": null,
           "showcase": false,

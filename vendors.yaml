@@ -27,8 +27,6 @@ vendors:
     url: https://status.snowflake.com/api/v2/incidents.json
   - name: netlify
     url: https://www.netlifystatus.com/api/v2/incidents.json
-  - name: sendgrid
-    url: https://status.sendgrid.com/api/v2/incidents.json
   - name: hubspot
     url: https://status.hubspot.com/api/v2/incidents.json
   - name: box

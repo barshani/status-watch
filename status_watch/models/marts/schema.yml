@@ -1,8 +1,28 @@
 version: 2
 models:
   - name: fct_incident
-    columns: 
-      - name: incident_id 
+    columns:
+      - name: incident_id
         data_tests:
           - unique
-          - not_null  
+          - not_null
+      - name: vendor_key
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_vendor')
+                field: vendor_key
+
+  - name: dim_vendor
+    columns:
+      - name: vendor_key
+        data_tests:
+          - unique
+          - not_null
+
+  - name: dim_component
+    columns:
+      - name: component_key
+        data_tests:
+          - unique
+          - not_null

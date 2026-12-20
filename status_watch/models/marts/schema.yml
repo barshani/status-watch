@@ -1,0 +1,8 @@
+version: 2
+models:
+  - name: fct_incident
+    columns: 
+      - name: incident_id 
+        data_tests:
+          - unique
+          - not_null  

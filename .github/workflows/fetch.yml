@@ -32,6 +32,14 @@ jobs:
 
       - name: Build report
         run: python src/report.py
+  
+      - name: dbt run
+        run: dbt run
+        working-directory: status_watch
+
+      - name: dbt test
+        run: dbt test
+        working-directory: status_watch
 
       - name: Commit new snapshots
         if: ${{ !cancelled() }}

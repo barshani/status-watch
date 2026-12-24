@@ -1,0 +1,4062 @@
+{
+  "page": {
+    "id": "yh6f0r4529hb",
+    "name": "Cloudflare Status",
+    "url": "https://www.cloudflarestatus.com",
+    "time_zone": "Etc/UTC",
+    "updated_at": "2026-12-24T12:31:23.093Z"
+  },
+  "incidents": [
+    {
+      "id": "dhbos9v47xo3",
+      "name": "Increased HTTP 522 Errors in Frankfurt, Germany",
+      "status": "resolved",
+      "created_at": "2026-12-24T09:28:05.979Z",
+      "updated_at": "2026-12-24T10:04:55.274Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-24T10:04:55.274Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/dhbos9v47xo3",
+      "started_at": "2026-12-24T09:28:05.978Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "edyvtwx7nmua",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "dhbos9v47xo3",
+          "created_at": "2026-12-24T10:04:55.274Z",
+          "updated_at": "2026-12-24T10:04:55.274Z",
+          "display_at": "2026-12-24T10:04:55.274Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "j72dln481xi6",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "dhbos9v47xo3",
+          "created_at": "2026-12-24T09:40:07.537Z",
+          "updated_at": "2026-12-24T09:40:07.537Z",
+          "display_at": "2026-12-24T09:40:07.537Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "ub1ufaiorixi",
+          "status": "identified",
+          "body": "Cloudflare is investigating an increased level of HTTP 522 errors from Frankfurt, Germany (FRA). We are working to analyse and mitigate this problem. More updates to follow shortly.",
+          "incident_id": "dhbos9v47xo3",
+          "created_at": "2026-12-24T09:28:05.979Z",
+          "updated_at": "2026-12-24T09:28:05.979Z",
+          "display_at": "2026-12-24T09:28:05.979Z",
+          "affected_components": [
+            {
+              "code": "4n0gb0kh02gf",
+              "name": "Network Services - Network",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "4n0gb0kh02gf",
+          "name": "Network",
+          "status": "operational",
+          "created_at": "2023-01-13T13:39:19.000Z",
+          "updated_at": "2026-12-24T10:04:55.274Z",
+          "position": 1,
+          "description": null,
+          "showcase": false,
+          "start_date": "2023-01-13",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "hv3mif375if3",
+      "name": "Elevated errors when creating Workers with static assets",
+      "status": "resolved",
+      "created_at": "2026-12-24T02:15:52.838Z",
+      "updated_at": "2026-12-24T02:36:33.449Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-24T02:36:33.449Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/hv3mif375if3",
+      "started_at": "2026-12-24T02:15:52.838Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "ixam4qdndzg5",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "hv3mif375if3",
+          "created_at": "2026-12-24T02:36:33.449Z",
+          "updated_at": "2026-12-24T02:36:33.449Z",
+          "display_at": "2026-12-24T02:36:33.449Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "17nw3i74jdi8",
+          "status": "identified",
+          "body": "The issue has been identified and a fix is being implemented.",
+          "incident_id": "hv3mif375if3",
+          "created_at": "2026-12-24T02:19:41.305Z",
+          "updated_at": "2026-12-24T02:19:41.305Z",
+          "display_at": "2026-12-24T02:19:41.305Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "3osim32j3liq",
+          "status": "investigating",
+          "body": "Requests to create a Worker with static assets or requests to upload static assets may be experiencing elevated error rates.",
+          "incident_id": "hv3mif375if3",
+          "created_at": "2026-12-24T02:15:52.838Z",
+          "updated_at": "2026-12-24T02:15:52.838Z",
+          "display_at": "2026-12-24T02:15:52.838Z",
+          "affected_components": [
+            {
+              "code": "57srcl8zcn7c",
+              "name": "Developer Services - Workers",
+              "old_status": "degraded_performance",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "57srcl8zcn7c",
+          "name": "Workers",
+          "status": "degraded_performance",
+          "created_at": "2019-01-24T16:49:08.000Z",
+          "updated_at": "2026-12-24T02:36:33.449Z",
+          "position": 1,
+          "description": "Cloudflare Workers provides a serverless execution environment that allows you to create new applications or augment existing ones without configuring or maintaining infrastructure",
+          "showcase": false,
+          "start_date": null,
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "pjzreomy4hq0",
+      "name": "Network Performance Issues in Queretaro, Mexico",
+      "status": "resolved",
+      "created_at": "2026-12-24T06:56:02.436Z",
+      "updated_at": "2026-12-24T07:01:16.625Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-23T21:18:00.000Z",
+      "impact": "none",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/pjzreomy4hq0",
+      "started_at": "2026-12-23T18:52:00.000Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "c737zwsgatn4",
+          "status": "resolved",
+          "body": "Between 18:52 and 21:18 UTC on December 23, 2026. Cloudflare experienced issues with network performance in Queretaro, Mexico. This resulted in elevated 5xx errors, latency and connection timeouts for traffic passing through this location. This incident has been resolved.",
+          "incident_id": "pjzreomy4hq0",
+          "created_at": "2026-12-24T06:56:02.436Z",
+          "updated_at": "2026-12-24T06:56:02.436Z",
+          "display_at": "2026-12-23T21:18:00.000Z",
+          "affected_components": [
+            {
+              "code": "0n209sgnr1dp",
+              "name": "North America - Queretaro, Mexico - (QRO)",
+              "old_status": "operational",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "0n209sgnr1dp",
+          "name": "Queretaro, Mexico - (QRO)",
+          "status": "operational",
+          "created_at": "2019-04-04T01:53:41.000Z",
+          "updated_at": "2026-12-24T06:56:02.436Z",
+          "position": 43,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "4l01sk5cdn5c",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "k05f87xs977v",
+      "name": "AI Gateway TypeSafe Jev models returning 503 errors",
+      "status": "resolved",
+      "created_at": "2026-12-23T18:45:59.547Z",
+      "updated_at": "2026-12-23T18:46:16.233Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-23T18:08:00.000Z",
+      "impact": "none",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/k05f87xs977v",
+      "started_at": "2026-12-23T17:38:00.000Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "r2i47l7yelfg",
+          "status": "resolved",
+          "body": "Between 17:38 and 18:08 UTC on December 23, 2026, requests to TypeSafe Jev models through AI Gateway unified billing returned 503 errors. Requests using a customer's own TypeSafe API key (BYOK) and requests to other providers were not affected by this issue. The issue was on Cloudflare's side and has been resolved.\nImpacted services: AI Gateway\nImpacted regions: Global",
+          "incident_id": "k05f87xs977v",
+          "created_at": "2026-12-23T18:45:59.547Z",
+          "updated_at": "2026-12-23T18:45:59.547Z",
+          "display_at": "2026-12-23T18:08:00.000Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [],
+      "reminder_intervals": null
+    },
+    {
+      "id": "hbkppuwxmyjw",
+      "name": "Increased latency and cache purge delays in London, UK",
+      "status": "resolved",
+      "created_at": "2026-12-23T03:12:47.401Z",
+      "updated_at": "2026-12-23T07:30:10.589Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-23T07:30:10.589Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw",
+      "started_at": "2026-12-23T03:12:47.401Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "qhq9k17zi8vz",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "hbkppuwxmyjw",
+          "created_at": "2026-12-23T07:30:10.589Z",
+          "updated_at": "2026-12-23T07:30:10.589Z",
+          "display_at": "2026-12-23T07:30:10.589Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "pdqm4tnggkx3",
+          "status": "monitoring",
+          "body": "Between 02:22 and 03:04 UTC, some customers experienced increased latency and delayed cache purges in London, UK. A fix is in place and we are monitoring the results.",
+          "incident_id": "hbkppuwxmyjw",
+          "created_at": "2026-12-23T03:12:47.401Z",
+          "updated_at": "2026-12-23T03:12:47.401Z",
+          "display_at": "2026-12-23T03:12:47.401Z",
+          "affected_components": [
+            {
+              "code": "5wnz34mhfhrk",
+              "name": "CDN & Performance - CDN/Cache",
+              "old_status": "operational",
+              "new_status": "operational"
+            },
+            {
+              "code": "shcqh0p22750",
+              "name": "Europe - London, United Kingdom - (LHR)",
+              "old_status": "under_maintenance",
+              "new_status": "operational"
+            },
+            {
+              "code": "fbvx0hxhhdj0",
+              "name": "CDN & Performance - CDN Cache Purge",
+              "old_status": "operational",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "5wnz34mhfhrk",
+          "name": "CDN/Cache",
+          "status": "operational",
+          "created_at": "2020-03-25T19:03:33.000Z",
+          "updated_at": "2026-12-23T07:30:10.589Z",
+          "position": 1,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "fbvx0hxhhdj0",
+          "name": "CDN Cache Purge",
+          "status": "operational",
+          "created_at": "2019-01-31T16:54:52.000Z",
+          "updated_at": "2026-12-23T07:30:10.589Z",
+          "position": 4,
+          "description": "CDN single file cache purging service",
+          "showcase": false,
+          "start_date": null,
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "shcqh0p22750",
+          "name": "London, United Kingdom - (LHR)",
+          "status": "operational",
+          "created_at": "2014-10-27T20:36:04.000Z",
+          "updated_at": "2026-12-23T07:30:10.589Z",
+          "position": 24,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "zqxhg7y54vy8",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "h3h17rt2ph5g",
+      "name": "Durable Objects and Downstream Service Errors in Western North America",
+      "status": "resolved",
+      "created_at": "2026-12-23T02:02:42.333Z",
+      "updated_at": "2026-12-23T02:43:37.768Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-23T02:43:37.768Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
+      "started_at": "2026-12-23T02:02:42.333Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "xi7nteyfhzfr",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "h3h17rt2ph5g",
+          "created_at": "2026-12-23T02:43:37.768Z",
+          "updated_at": "2026-12-23T02:43:37.768Z",
+          "display_at": "2026-12-23T02:43:37.768Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "y6uwrwhm0hdq",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "h3h17rt2ph5g",
+          "created_at": "2026-12-23T02:30:19.364Z",
+          "updated_at": "2026-12-23T02:30:19.364Z",
+          "display_at": "2026-12-23T02:30:19.364Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "fgg3nrmi95q0",
+          "status": "identified",
+          "body": "The issue has been identified and a fix is being implemented.",
+          "incident_id": "h3h17rt2ph5g",
+          "created_at": "2026-12-23T02:30:13.135Z",
+          "updated_at": "2026-12-23T02:30:13.135Z",
+          "display_at": "2026-12-23T02:30:13.135Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "9fsw7j26tpp1",
+          "status": "investigating",
+          "body": "Cloudflare is investigating issues causing an increase of errors for Durable Objects and downstream services in Western North America. We are working to analyse and mitigate this problem. More updates to follow shortly.",
+          "incident_id": "h3h17rt2ph5g",
+          "created_at": "2026-12-23T02:02:42.333Z",
+          "updated_at": "2026-12-23T02:02:42.333Z",
+          "display_at": "2026-12-23T02:02:42.333Z",
+          "affected_components": [
+            {
+              "code": "c9mqrzw6nzvg",
+              "name": "AI - AI Search",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "nd77krz8224v",
+              "name": "Developer Services - Containers",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "z0yd3sxqjqdm",
+              "name": "Developer Services - D1",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "bty1yz6dhh0v",
+              "name": "Developer Services - Durable Objects",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "pg21w9xb991r",
+              "name": "Developer Services - Workers Assets",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "5df6y9z3fsky",
+              "name": "Developer Services - Workflows",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "2cwyccg7b7xb",
+              "name": "Developer Services - Artifacts",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "bty1yz6dhh0v",
+          "name": "Durable Objects",
+          "status": "operational",
+          "created_at": "2023-06-12T14:55:22.000Z",
+          "updated_at": "2026-12-23T02:43:37.768Z",
+          "position": 2,
+          "description": "Durable Objects provide low-latency coordination and consistent permanent storage for the Workers platform.",
+          "showcase": false,
+          "start_date": "2023-06-12",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "c9mqrzw6nzvg",
+          "name": "AI Search",
+          "status": "operational",
+          "created_at": "2026-02-13T13:28:33.000Z",
+          "updated_at": "2026-12-23T02:43:37.768Z",
+          "position": 3,
+          "description": null,
+          "showcase": false,
+          "start_date": "2026-02-13",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "2cwyccg7b7xb",
+          "name": "Artifacts",
+          "status": "operational",
+          "created_at": "2026-07-16T17:07:32.000Z",
+          "updated_at": "2026-12-23T02:43:37.768Z",
+          "position": 3,
+          "description": null,
+          "showcase": false,
+          "start_date": "2026-07-16",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "nd77krz8224v",
+          "name": "Containers",
+          "status": "operational",
+          "created_at": "2025-07-23T11:03:53.000Z",
+          "updated_at": "2026-12-23T02:43:37.768Z",
+          "position": 5,
+          "description": "Cloudflare Containers",
+          "showcase": false,
+          "start_date": "2025-07-23",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "z0yd3sxqjqdm",
+          "name": "D1",
+          "status": "operational",
+          "created_at": "2024-02-09T08:57:38.000Z",
+          "updated_at": "2026-12-23T02:43:37.768Z",
+          "position": 6,
+          "description": null,
+          "showcase": false,
+          "start_date": "2024-02-09",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "pg21w9xb991r",
+          "name": "Workers Assets",
+          "status": "operational",
+          "created_at": "2026-03-30T11:50:12.000Z",
+          "updated_at": "2026-12-23T02:43:37.768Z",
+          "position": 19,
+          "description": null,
+          "showcase": false,
+          "start_date": "2026-03-30",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "5df6y9z3fsky",
+          "name": "Workflows",
+          "status": "operational",
+          "created_at": "2025-04-04T09:39:26.000Z",
+          "updated_at": "2026-12-23T02:43:37.768Z",
+          "position": 23,
+          "description": "Workflows is Cloudflare Durable Execution engine, that give the ability to build and execute applications that are durable in the face of errors, network issues, upstream API outages, rate limits, and (most importantly) infrastructure failure.",
+          "showcase": false,
+          "start_date": "2025-04-04",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "ajr2y78eq34b",
+      "name": "Cloudflare Email Sending Setup Issues",
+      "status": "resolved",
+      "created_at": "2026-12-22T21:01:56.301Z",
+      "updated_at": "2026-12-22T22:06:56.586Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-22T22:06:56.586Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/ajr2y78eq34b",
+      "started_at": "2026-12-22T21:01:56.301Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "qr6gebjgm60j",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "ajr2y78eq34b",
+          "created_at": "2026-12-22T22:06:56.586Z",
+          "updated_at": "2026-12-22T22:06:56.586Z",
+          "display_at": "2026-12-22T22:06:56.586Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "uye0748tdwqw",
+          "status": "investigating",
+          "body": "Cloudflare is investigating issues with Email Sending setup. Customers newly onboarding to Email Sending may be unable to complete setup, and attempts to send email from affected accounts will fail. Accounts that have already completed setup are not affected by this issue. We are working to mitigate this problem. More updates to follow shortly.",
+          "incident_id": "ajr2y78eq34b",
+          "created_at": "2026-12-22T21:01:56.301Z",
+          "updated_at": "2026-12-22T21:01:56.301Z",
+          "display_at": "2026-12-22T21:01:56.301Z",
+          "affected_components": [
+            {
+              "code": "ljfdq8wbsmp6",
+              "name": "Email - Email Sending",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "ljfdq8wbsmp6",
+          "name": "Email Sending",
+          "status": "operational",
+          "created_at": "2026-05-13T14:41:51.000Z",
+          "updated_at": "2026-12-22T22:06:56.586Z",
+          "position": 2,
+          "description": null,
+          "showcase": false,
+          "start_date": "2026-05-13",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "afbqfnpw4xve",
+      "name": "Increased HTTP Errors in Amsterdam",
+      "status": "resolved",
+      "created_at": "2026-12-21T14:27:17.124Z",
+      "updated_at": "2026-12-21T18:22:07.795Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-21T18:22:07.795Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve",
+      "started_at": "2026-12-21T14:27:17.125Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "qcus9om29mj1",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "afbqfnpw4xve",
+          "created_at": "2026-12-21T18:22:07.795Z",
+          "updated_at": "2026-12-21T18:22:07.795Z",
+          "display_at": "2026-12-21T18:22:07.795Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "344q7j5c0dl9",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.\nImpact was observed between 13:35 and 13:51 UTC.",
+          "incident_id": "afbqfnpw4xve",
+          "created_at": "2026-12-21T14:40:33.627Z",
+          "updated_at": "2026-12-21T14:43:32.942Z",
+          "display_at": "2026-12-21T14:40:33.627Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "ozm3jjzql9zc",
+          "status": "investigating",
+          "body": "Cloudflare is investigating an increased level of HTTP errors in Amsterdam (AMS). We are working to analyse and mitigate this problem. \nMore updates to follow shortly.",
+          "incident_id": "afbqfnpw4xve",
+          "created_at": "2026-12-21T14:27:17.124Z",
+          "updated_at": "2026-12-21T14:27:17.124Z",
+          "display_at": "2026-12-21T14:27:17.124Z",
+          "affected_components": [
+            {
+              "code": "57ctn3f2qsyj",
+              "name": "Europe - Amsterdam, Netherlands - (AMS)",
+              "old_status": "operational",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "57ctn3f2qsyj",
+          "name": "Amsterdam, Netherlands - (AMS)",
+          "status": "operational",
+          "created_at": "2014-10-27T20:35:05.000Z",
+          "updated_at": "2026-12-21T18:22:07.795Z",
+          "position": 1,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "zqxhg7y54vy8",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "qknwl1v68721",
+      "name": "Incorrect geo location for some Cloudflare WARP users",
+      "status": "investigating",
+      "created_at": "2026-12-18T07:25:49.797Z",
+      "updated_at": "2026-12-21T15:35:44.060Z",
+      "monitoring_at": null,
+      "resolved_at": null,
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
+      "started_at": "2026-12-18T07:25:49.797Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "5e69626p270c",
+          "status": "investigating",
+          "body": "We\u2019re continuing to investigate an issue that prevents some Cloudflare One users from signing in to Microsoft 365. Some connections are being reported as coming from the wrong country, which can block sign-ins for organizations that restrict access by location. We\u2019re working with a third party to confirm which connections are affected. We don\u2019t yet have an estimated time for resolution.",
+          "incident_id": "qknwl1v68721",
+          "created_at": "2026-12-21T15:35:44.060Z",
+          "updated_at": "2026-12-21T15:35:44.060Z",
+          "display_at": "2026-12-21T15:35:44.060Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "kmz57t38ov22",
+          "status": "investigating",
+          "body": "Cloudflare is investigating issues with customers using Cloudflare WARP dedicated egress IPs being incorrectly geolocated by some third party services.",
+          "incident_id": "qknwl1v68721",
+          "created_at": "2026-12-18T07:25:49.797Z",
+          "updated_at": "2026-12-18T07:25:49.797Z",
+          "display_at": "2026-12-18T07:25:49.797Z",
+          "affected_components": [
+            {
+              "code": "bjvy4v384csg",
+              "name": "Zero Trust - WARP",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "bjvy4v384csg",
+          "name": "WARP",
+          "status": "degraded_performance",
+          "created_at": "2026-07-03T21:14:10.000Z",
+          "updated_at": "2026-12-18T07:25:49.797Z",
+          "position": 17,
+          "description": null,
+          "showcase": false,
+          "start_date": "2026-07-03",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "1se6byabmz0c",
+      "name": "Network Performance Issues in S\u00e3o Paulo, Brazil",
+      "status": "resolved",
+      "created_at": "2026-12-19T19:35:20.034Z",
+      "updated_at": "2026-12-20T15:53:47.100Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-20T15:53:47.100Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
+      "started_at": "2026-12-19T19:35:20.033Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "v9pids90b5xp",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "1se6byabmz0c",
+          "created_at": "2026-12-20T15:53:47.100Z",
+          "updated_at": "2026-12-20T15:53:47.100Z",
+          "display_at": "2026-12-20T15:53:47.100Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "7s6x858v7kj3",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "1se6byabmz0c",
+          "created_at": "2026-12-20T07:36:49.924Z",
+          "updated_at": "2026-12-20T07:36:49.924Z",
+          "display_at": "2026-12-20T07:36:49.924Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "d4l4cntw9176",
+          "status": "identified",
+          "body": "The issue has been identified and a fix is being implemented.",
+          "incident_id": "1se6byabmz0c",
+          "created_at": "2026-12-19T21:21:01.361Z",
+          "updated_at": "2026-12-19T21:21:01.361Z",
+          "display_at": "2026-12-19T21:21:01.361Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "ckuyzdbmy6fq",
+          "status": "investigating",
+          "body": "Cloudflare is investigating an issue affecting network performance in S\u00e3o Paulo, Brazil (GRU). We are working to resolve this issue.",
+          "incident_id": "1se6byabmz0c",
+          "created_at": "2026-12-19T19:35:20.034Z",
+          "updated_at": "2026-12-19T19:35:20.034Z",
+          "display_at": "2026-12-19T19:35:20.034Z",
+          "affected_components": [
+            {
+              "code": "73mbn78m0yzm",
+              "name": "Latin America & the Caribbean - S\u00e3o Paulo, Brazil - (GRU)",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "73mbn78m0yzm",
+          "name": "S\u00e3o Paulo, Brazil - (GRU)",
+          "status": "operational",
+          "created_at": "2014-10-27T21:45:14.000Z",
+          "updated_at": "2026-12-20T15:53:47.100Z",
+          "position": 43,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "91blz4ztt7dm",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "l5wiasj8yc5m",
+      "name": "Elevated R2 error rates in Europe",
+      "status": "resolved",
+      "created_at": "2026-12-21T18:12:24.758Z",
+      "updated_at": "2026-12-21T18:12:48.107Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-19T19:01:00.000Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/l5wiasj8yc5m",
+      "started_at": "2026-12-19T00:34:00.000Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "g6295mk3vq18",
+          "status": "resolved",
+          "body": "Cloudflare has resolved an issue that caused elevated rates of 503 errors for R2 read requests in Western Europe (WEUR) and Eastern Europe (EEUR) on 19 December from 12:34 to 19:01 UTC. Services have returned to normal operation.",
+          "incident_id": "l5wiasj8yc5m",
+          "created_at": "2026-12-21T18:12:24.758Z",
+          "updated_at": "2026-12-21T18:12:24.758Z",
+          "display_at": "2026-12-19T19:01:00.000Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [],
+      "reminder_intervals": null
+    },
+    {
+      "id": "t5adk43k0vij",
+      "name": "PagerDuty Alert Delivery Delays",
+      "status": "resolved",
+      "created_at": "2026-12-19T14:46:32.464Z",
+      "updated_at": "2026-12-19T15:48:18.459Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-19T15:48:18.459Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/t5adk43k0vij",
+      "started_at": "2026-12-19T14:46:32.464Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "0ocnbs91vrl2",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "t5adk43k0vij",
+          "created_at": "2026-12-19T15:48:18.459Z",
+          "updated_at": "2026-12-19T15:48:18.459Z",
+          "display_at": "2026-12-19T15:48:18.459Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "j5w5v0pct3na",
+          "status": "investigating",
+          "body": "Cloudflare is investigating delays in PagerDuty alert delivery. Some alerts may arrive up to 30 minutes later than expected. Other alert delivery methods are not affected. Cloudflare is working to restore normal delivery and will provide updates as they become available.",
+          "incident_id": "t5adk43k0vij",
+          "created_at": "2026-12-19T14:46:32.464Z",
+          "updated_at": "2026-12-19T14:46:32.464Z",
+          "display_at": "2026-12-19T14:46:32.464Z",
+          "affected_components": [
+            {
+              "code": "5xvn0m7tthlf",
+              "name": "Dashboard & API - Notifications",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "5xvn0m7tthlf",
+          "name": "Notifications",
+          "status": "operational",
+          "created_at": "2022-09-13T12:50:58.000Z",
+          "updated_at": "2026-12-19T15:48:18.459Z",
+          "position": 7,
+          "description": null,
+          "showcase": false,
+          "start_date": "2022-09-13",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "kd9clyqk8rp5",
+      "name": "Increased HTTP Response Times",
+      "status": "resolved",
+      "created_at": "2026-12-17T17:15:05.364Z",
+      "updated_at": "2026-12-18T17:12:41.781Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-18T17:12:41.781Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
+      "started_at": "2026-12-17T17:15:05.364Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "4lruqvbjh1lh",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "kd9clyqk8rp5",
+          "created_at": "2026-12-18T17:12:41.781Z",
+          "updated_at": "2026-12-18T17:12:41.781Z",
+          "display_at": "2026-12-18T17:12:41.781Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "66e594j9wzhw",
+          "status": "identified",
+          "body": "We're deploying a fix starting Friday 18 December 2026 at 06:00 UTC.  While the fix is being deployed, you might see: \nBrief slow requests: a small share of requests may take 2\u201310 seconds to start responding. This can include cached content.\n499 status codes in your logs: visitors with short timeouts may abandon a slow request. A visitor that retries will succeed.",
+          "incident_id": "kd9clyqk8rp5",
+          "created_at": "2026-12-18T02:33:55.964Z",
+          "updated_at": "2026-12-18T02:33:55.964Z",
+          "display_at": "2026-12-18T02:33:55.964Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "vwbbmsgp9uc3",
+          "status": "investigating",
+          "body": "Cloudflare is investigating an issue causing increased response times for some HTTP requests across multiple data centers. Visitors to affected websites and applications may experience intermittent slow loading times.\n\nAdditionally, some R2 requests may fail with a 409 status code.\n\nWe are working to resolve the issue and will provide further updates as more information becomes available.",
+          "incident_id": "kd9clyqk8rp5",
+          "created_at": "2026-12-17T17:15:05.364Z",
+          "updated_at": "2026-12-17T18:03:18.977Z",
+          "display_at": "2026-12-17T17:15:05.364Z",
+          "affected_components": [
+            {
+              "code": "5wnz34mhfhrk",
+              "name": "CDN & Performance - CDN/Cache",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "5wnz34mhfhrk",
+          "name": "CDN/Cache",
+          "status": "operational",
+          "created_at": "2020-03-25T19:03:33.000Z",
+          "updated_at": "2026-12-23T07:30:10.589Z",
+          "position": 1,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "2m7q8p369qhi",
+      "name": "Increased latency and packet loss in Mumbai and New Delhi.",
+      "status": "resolved",
+      "created_at": "2026-12-18T06:34:29.813Z",
+      "updated_at": "2026-12-18T06:54:39.336Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-18T06:54:39.336Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/2m7q8p369qhi",
+      "started_at": "2026-12-18T06:34:29.812Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "45pvru4b10pn",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "2m7q8p369qhi",
+          "created_at": "2026-12-18T06:54:39.336Z",
+          "updated_at": "2026-12-18T06:54:39.336Z",
+          "display_at": "2026-12-18T06:54:39.336Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "cefheplr4mr8",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "2m7q8p369qhi",
+          "created_at": "2026-12-18T06:41:22.085Z",
+          "updated_at": "2026-12-18T06:41:22.085Z",
+          "display_at": "2026-12-18T06:41:22.085Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "vm3et0vbdzp8",
+          "status": "investigating",
+          "body": "Cloudflare is aware of increased latency and packet loss for customers in Mumbai and New Delhi and is investigating.",
+          "incident_id": "2m7q8p369qhi",
+          "created_at": "2026-12-18T06:34:29.813Z",
+          "updated_at": "2026-12-18T06:34:29.813Z",
+          "display_at": "2026-12-18T06:34:29.813Z",
+          "affected_components": [
+            {
+              "code": "t3d07wlg67nl",
+              "name": "Asia - Mumbai, India - (BOM)",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "wr8jt2slt0cp",
+              "name": "Asia - New Delhi, India - (DEL)",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "t3d07wlg67nl",
+          "name": "Mumbai, India - (BOM)",
+          "status": "operational",
+          "created_at": "2015-10-27T20:12:43.000Z",
+          "updated_at": "2026-12-22T10:45:15.968Z",
+          "position": 49,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "77867vxkttgw",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "wr8jt2slt0cp",
+          "name": "New Delhi, India - (DEL)",
+          "status": "operational",
+          "created_at": "2015-10-27T20:12:23.000Z",
+          "updated_at": "2026-12-18T06:54:39.336Z",
+          "position": 52,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "77867vxkttgw",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "yjleq6nkou95",
+      "name": "Network Performance Issues in Asia Pacific",
+      "status": "resolved",
+      "created_at": "2026-12-17T12:29:27.673Z",
+      "updated_at": "2026-12-18T05:26:09.582Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-18T05:26:09.582Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95",
+      "started_at": "2026-12-17T12:29:27.673Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "3qyh2vbxm2j7",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "yjleq6nkou95",
+          "created_at": "2026-12-18T05:26:09.582Z",
+          "updated_at": "2026-12-18T05:26:09.582Z",
+          "display_at": "2026-12-18T05:26:09.582Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "ro680vcq6vw6",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "yjleq6nkou95",
+          "created_at": "2026-12-17T12:52:27.246Z",
+          "updated_at": "2026-12-17T12:52:27.246Z",
+          "display_at": "2026-12-17T12:52:27.246Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "fhivhagopxlb",
+          "status": "investigating",
+          "body": "Cloudflare is investigating network performance degradation affecting parts of the Asia Pacific region. \nWe are working to identify the cause and mitigate the impact. \nWe will provide further updates as more information becomes available.",
+          "incident_id": "yjleq6nkou95",
+          "created_at": "2026-12-17T12:29:27.673Z",
+          "updated_at": "2026-12-17T12:29:27.673Z",
+          "display_at": "2026-12-17T12:29:27.673Z",
+          "affected_components": [
+            {
+              "code": "4n0gb0kh02gf",
+              "name": "Network Services - Network",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "4n0gb0kh02gf",
+          "name": "Network",
+          "status": "operational",
+          "created_at": "2023-01-13T13:39:19.000Z",
+          "updated_at": "2026-12-24T10:04:55.274Z",
+          "position": 1,
+          "description": null,
+          "showcase": false,
+          "start_date": "2023-01-13",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "p99730j8ttvg",
+      "name": "Elevated write errors for R2 Object Storage",
+      "status": "resolved",
+      "created_at": "2026-12-16T18:10:34.483Z",
+      "updated_at": "2026-12-16T19:45:38.782Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-16T19:45:38.782Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg",
+      "started_at": "2026-12-16T18:10:34.483Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "cqtop960mjz9",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "p99730j8ttvg",
+          "created_at": "2026-12-16T19:45:38.782Z",
+          "updated_at": "2026-12-16T19:45:38.782Z",
+          "display_at": "2026-12-16T19:45:38.782Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "l6r7csm91rg0",
+          "status": "monitoring",
+          "body": "Some customers experienced intermittent errors when uploading objects to R2 in the San Jose and Phoenix storage regions. Write error rates have returned to normal, and we are monitoring for recurrence.",
+          "incident_id": "p99730j8ttvg",
+          "created_at": "2026-12-16T18:10:34.483Z",
+          "updated_at": "2026-12-16T18:10:34.483Z",
+          "display_at": "2026-12-16T18:10:34.483Z",
+          "affected_components": [
+            {
+              "code": "hb7g5sq2zz0h",
+              "name": "Developer Services - R2",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "hb7g5sq2zz0h",
+          "name": "R2",
+          "status": "operational",
+          "created_at": "2022-07-05T10:55:24.000Z",
+          "updated_at": "2026-12-21T07:52:57.871Z",
+          "position": 15,
+          "description": "High-performance storage for files and objects with zero egress charges",
+          "showcase": false,
+          "start_date": "2022-07-05",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "228mnyxy3xlo",
+      "name": "Magic Transit packet loss in S\u00e3o Paulo",
+      "status": "resolved",
+      "created_at": "2026-12-16T16:20:39.338Z",
+      "updated_at": "2026-12-16T18:12:19.119Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-16T18:12:19.119Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/228mnyxy3xlo",
+      "started_at": "2026-12-16T16:20:39.338Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "b7vep63wnn2s",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "228mnyxy3xlo",
+          "created_at": "2026-12-16T18:12:19.119Z",
+          "updated_at": "2026-12-16T18:12:19.119Z",
+          "display_at": "2026-12-16T18:12:19.119Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "ulkgh607x279",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "228mnyxy3xlo",
+          "created_at": "2026-12-16T16:51:10.759Z",
+          "updated_at": "2026-12-16T16:51:10.759Z",
+          "display_at": "2026-12-16T16:51:10.759Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "563c3ce0nzut",
+          "status": "identified",
+          "body": "Cloudflare has identified an issue affecting Magic Transit customers with Advanced TCP Protection enabled whose traffic is served from our S\u00e3o Paulo, Brazil (GRU) data centers. Since approximately 10:20 UTC on December 16, affected customers may see intermittent packet loss, TCP connection timeouts and increased latency for traffic passing through this location. Traffic in other locations is not affected.",
+          "incident_id": "228mnyxy3xlo",
+          "created_at": "2026-12-16T16:20:39.338Z",
+          "updated_at": "2026-12-16T16:20:39.338Z",
+          "display_at": "2026-12-16T16:20:39.338Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [],
+      "reminder_intervals": null
+    },
+    {
+      "id": "6owxhywx68cl",
+      "name": "R2 performance issues in Chicago, Illinois",
+      "status": "resolved",
+      "created_at": "2026-12-16T08:09:20.991Z",
+      "updated_at": "2026-12-16T09:29:30.092Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-16T09:29:30.092Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/6owxhywx68cl",
+      "started_at": "2026-12-16T08:09:20.991Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "xu66yhz1lky6",
+          "status": "resolved",
+          "body": "This incident is cancelled as there is no customer impact. ",
+          "incident_id": "6owxhywx68cl",
+          "created_at": "2026-12-16T09:29:30.092Z",
+          "updated_at": "2026-12-16T09:29:30.092Z",
+          "display_at": "2026-12-16T09:29:30.092Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "fdl31qtt6dor",
+          "status": "investigating",
+          "body": "Cloudflare is investigating R2 performance issues in Chicago. Users may experience elevated error rates. More updates to follow shortly.",
+          "incident_id": "6owxhywx68cl",
+          "created_at": "2026-12-16T08:09:20.991Z",
+          "updated_at": "2026-12-16T08:09:20.991Z",
+          "display_at": "2026-12-16T08:09:20.991Z",
+          "affected_components": [
+            {
+              "code": "z9v8znl25w0f",
+              "name": "North America - Chicago, United States - (ORD)",
+              "old_status": "under_maintenance",
+              "new_status": "operational"
+            },
+            {
+              "code": "hb7g5sq2zz0h",
+              "name": "Developer Services - R2",
+              "old_status": "operational",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "z9v8znl25w0f",
+          "name": "Chicago, United States - (ORD)",
+          "status": "operational",
+          "created_at": "2014-10-27T19:57:04.000Z",
+          "updated_at": "2026-12-22T13:30:14.392Z",
+          "position": 11,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "4l01sk5cdn5c",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "hb7g5sq2zz0h",
+          "name": "R2",
+          "status": "operational",
+          "created_at": "2022-07-05T10:55:24.000Z",
+          "updated_at": "2026-12-21T07:52:57.871Z",
+          "position": 15,
+          "description": "High-performance storage for files and objects with zero egress charges",
+          "showcase": false,
+          "start_date": "2022-07-05",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "v7x1svm4k0n6",
+      "name": "AI Gateway Meta models returning 503 errors",
+      "status": "resolved",
+      "created_at": "2026-12-15T16:23:22.216Z",
+      "updated_at": "2026-12-15T23:22:36.414Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-15T23:22:36.414Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6",
+      "started_at": "2026-12-15T16:23:22.215Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "hb6r56ko5dxj",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "v7x1svm4k0n6",
+          "created_at": "2026-12-15T23:22:36.414Z",
+          "updated_at": "2026-12-15T23:22:36.414Z",
+          "display_at": "2026-12-15T23:22:36.414Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "jr6ln97vlzct",
+          "status": "investigating",
+          "body": "We are currently investigating an issue where requests to Meta models through AI Gateway unified billing are returning 503 errors. \nOur team is currently investigating this issue.",
+          "incident_id": "v7x1svm4k0n6",
+          "created_at": "2026-12-15T16:23:22.216Z",
+          "updated_at": "2026-12-15T16:23:22.216Z",
+          "display_at": "2026-12-15T16:23:22.216Z",
+          "affected_components": [
+            {
+              "code": "0311l882p558",
+              "name": "AI - AI Gateway",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "0311l882p558",
+          "name": "AI Gateway",
+          "status": "operational",
+          "created_at": "2024-05-31T09:52:06.000Z",
+          "updated_at": "2026-12-15T23:22:36.414Z",
+          "position": 2,
+          "description": "Cloudflare\u2019s AI Gateway allows you to gain visibility and control over your AI apps.",
+          "showcase": false,
+          "start_date": "2024-05-31",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "opouehn312z5",
+      "name": "Cloudflare Workers API Error",
+      "status": "resolved",
+      "created_at": "2026-12-15T18:34:23.270Z",
+      "updated_at": "2026-12-15T18:47:31.880Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-15T18:47:31.880Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/opouehn312z5",
+      "started_at": "2026-12-15T18:34:23.270Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "i7dp1orvxz4h",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "opouehn312z5",
+          "created_at": "2026-12-15T18:47:31.880Z",
+          "updated_at": "2026-12-15T18:47:31.880Z",
+          "display_at": "2026-12-15T18:47:31.880Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "aq86hubdvday",
+          "status": "monitoring",
+          "body": "API is recovering",
+          "incident_id": "opouehn312z5",
+          "created_at": "2026-12-15T18:42:00.907Z",
+          "updated_at": "2026-12-15T18:42:00.907Z",
+          "display_at": "2026-12-15T18:42:00.907Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "62vk2og5zuz1",
+          "status": "identified",
+          "body": "Cloudflare identified an increased errors when interacting with Workers API and Workers configuration in the dashboard. Customers might experience longer wait times on Workers endpoints, particularly when deploying a script. Workers that are already running in production are not affected. More updates to follow shortly.",
+          "incident_id": "opouehn312z5",
+          "created_at": "2026-12-15T18:34:23.270Z",
+          "updated_at": "2026-12-15T18:34:23.270Z",
+          "display_at": "2026-12-15T18:34:23.270Z",
+          "affected_components": [
+            {
+              "code": "57srcl8zcn7c",
+              "name": "Developer Services - Workers",
+              "old_status": "degraded_performance",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "57srcl8zcn7c",
+          "name": "Workers",
+          "status": "degraded_performance",
+          "created_at": "2019-01-24T16:49:08.000Z",
+          "updated_at": "2026-12-24T02:36:33.449Z",
+          "position": 1,
+          "description": "Cloudflare Workers provides a serverless execution environment that allows you to create new applications or augment existing ones without configuring or maintaining infrastructure",
+          "showcase": false,
+          "start_date": null,
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "7ylz2503s1lg",
+      "name": "Network Performance Issues in Luoyang Beijiao, China",
+      "status": "resolved",
+      "created_at": "2026-12-14T08:15:41.577Z",
+      "updated_at": "2026-12-14T08:50:14.794Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-14T08:50:14.794Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/7ylz2503s1lg",
+      "started_at": "2026-12-14T08:15:41.577Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "i66g9z926afu",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "7ylz2503s1lg",
+          "created_at": "2026-12-14T08:50:14.794Z",
+          "updated_at": "2026-12-14T08:50:14.794Z",
+          "display_at": "2026-12-14T08:50:14.794Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "90w086wvoflb",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "7ylz2503s1lg",
+          "created_at": "2026-12-14T08:36:23.445Z",
+          "updated_at": "2026-12-14T08:36:23.445Z",
+          "display_at": "2026-12-14T08:36:23.445Z",
+          "affected_components": [
+            {
+              "code": "4n0gb0kh02gf",
+              "name": "Network Services - Network",
+              "old_status": "degraded_performance",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "ex05x7r2rs00",
+          "status": "identified",
+          "body": "Cloudflare has identified issues with network performance in Luoyang Beijiao, China. We are working to mitigate this problem. More updates to follow shortly.",
+          "incident_id": "7ylz2503s1lg",
+          "created_at": "2026-12-14T08:15:41.577Z",
+          "updated_at": "2026-12-14T08:15:41.577Z",
+          "display_at": "2026-12-14T08:15:41.577Z",
+          "affected_components": [
+            {
+              "code": "4n0gb0kh02gf",
+              "name": "Network Services - Network",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "dflqb7d1csg7",
+              "name": "Asia - Luoyang, China - (LYA)",
+              "old_status": "partial_outage",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "4n0gb0kh02gf",
+          "name": "Network",
+          "status": "operational",
+          "created_at": "2023-01-13T13:39:19.000Z",
+          "updated_at": "2026-12-24T10:04:55.274Z",
+          "position": 1,
+          "description": null,
+          "showcase": false,
+          "start_date": "2023-01-13",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "21nr44vfl9we",
+      "name": "Network Performance Issues in Paris, France",
+      "status": "resolved",
+      "created_at": "2026-12-13T11:16:20.391Z",
+      "updated_at": "2026-12-13T11:16:33.335Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-13T11:00:00.000Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/21nr44vfl9we",
+      "started_at": "2026-12-13T10:56:00.000Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "nz7i4h9rsre3",
+          "status": "resolved",
+          "body": "Cloudflare is aware that between 10:56 and 11:00 UTC, there were Network Performance issues in Paris, France (CDG) datacenter. Users may have seen an increase in HTTP errors.  This has since been recovered.",
+          "incident_id": "21nr44vfl9we",
+          "created_at": "2026-12-13T11:16:20.391Z",
+          "updated_at": "2026-12-13T11:16:20.391Z",
+          "display_at": "2026-12-13T11:00:00.000Z",
+          "affected_components": [
+            {
+              "code": "4n0gb0kh02gf",
+              "name": "Network Services - Network",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "4n0gb0kh02gf",
+          "name": "Network",
+          "status": "operational",
+          "created_at": "2023-01-13T13:39:19.000Z",
+          "updated_at": "2026-12-24T10:04:55.274Z",
+          "position": 1,
+          "description": null,
+          "showcase": false,
+          "start_date": "2023-01-13",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "j1mkfnyzehvm",
+      "name": "Elevated R2 error rates in Eastern North America region",
+      "status": "resolved",
+      "created_at": "2026-12-11T16:15:03.308Z",
+      "updated_at": "2026-12-11T16:30:12.366Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-11T16:30:12.366Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm",
+      "started_at": "2026-12-11T16:15:03.308Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "5np8nikvrszk",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "j1mkfnyzehvm",
+          "created_at": "2026-12-11T16:30:12.366Z",
+          "updated_at": "2026-12-11T16:30:12.366Z",
+          "display_at": "2026-12-11T16:30:12.366Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "7hey2ms5qlco",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "j1mkfnyzehvm",
+          "created_at": "2026-12-11T16:23:23.091Z",
+          "updated_at": "2026-12-11T16:23:23.091Z",
+          "display_at": "2026-12-11T16:23:23.091Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "w5w5v6cgu9xj",
+          "status": "investigating",
+          "body": "Cloudflare is investigating elevated error rates affecting requests to buckets in Eastern North America (ENAM). \nWe are working to mitigate the issue and will provide further updates shortly.",
+          "incident_id": "j1mkfnyzehvm",
+          "created_at": "2026-12-11T16:15:03.308Z",
+          "updated_at": "2026-12-11T16:21:54.016Z",
+          "display_at": "2026-12-11T16:15:03.308Z",
+          "affected_components": [
+            {
+              "code": "hb7g5sq2zz0h",
+              "name": "Developer Services - R2",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "hb7g5sq2zz0h",
+          "name": "R2",
+          "status": "operational",
+          "created_at": "2022-07-05T10:55:24.000Z",
+          "updated_at": "2026-12-21T07:52:57.871Z",
+          "position": 15,
+          "description": "High-performance storage for files and objects with zero egress charges",
+          "showcase": false,
+          "start_date": "2022-07-05",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "fcxza02y1yhq",
+      "name": "Increased HTTP Errors in a few locations in the Middle East and Africa",
+      "status": "resolved",
+      "created_at": "2026-12-10T14:57:27.599Z",
+      "updated_at": "2026-12-11T01:06:19.875Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-11T01:06:19.875Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq",
+      "started_at": "2026-12-10T14:57:27.599Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "ila3pkcusl81",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "fcxza02y1yhq",
+          "created_at": "2026-12-11T01:06:19.875Z",
+          "updated_at": "2026-12-11T01:06:19.875Z",
+          "display_at": "2026-12-11T01:06:19.875Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "2t75422expbd",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "fcxza02y1yhq",
+          "created_at": "2026-12-10T21:49:14.727Z",
+          "updated_at": "2026-12-10T21:49:14.727Z",
+          "display_at": "2026-12-10T21:49:14.727Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "5wb25f4vnuc2",
+          "status": "identified",
+          "body": "We are continuing to work on a fix for the issue.",
+          "incident_id": "fcxza02y1yhq",
+          "created_at": "2026-12-10T16:48:03.356Z",
+          "updated_at": "2026-12-10T16:48:03.356Z",
+          "display_at": "2026-12-10T16:48:03.356Z",
+          "affected_components": [
+            {
+              "code": "rq86nd41r4t4",
+              "name": "Africa - Lagos, Nigeria - (LOS)",
+              "old_status": "under_maintenance",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "nxdg2bbkf525",
+              "name": "Africa - Abidjan, C\u00f4te d\u2019Ivoire - (ABJ)",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "wwbec91t9c8j",
+          "status": "identified",
+          "body": "Cloudflare identified an issue that caused an increased level of HTTP errors in Beirut, Lebanon (BEY), Luanda, Angola (LAD), and Lagos, Nigeria (LOS) between 14:13 and 15:40 UTC on December 10, 2026. During this time, customers may have experienced HTTP errors.",
+          "incident_id": "fcxza02y1yhq",
+          "created_at": "2026-12-10T14:57:27.599Z",
+          "updated_at": "2026-12-10T16:41:56.845Z",
+          "display_at": "2026-12-10T14:57:27.599Z",
+          "affected_components": [
+            {
+              "code": "xpjxwz2x742k",
+              "name": "Middle East - Beirut, Lebanon - (BEY)",
+              "old_status": "under_maintenance",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "fs644clrg00l",
+              "name": "Africa - Luanda, Angola - (LAD)",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "xpjxwz2x742k",
+          "name": "Beirut, Lebanon - (BEY)",
+          "status": "operational",
+          "created_at": "2018-02-08T11:33:14.000Z",
+          "updated_at": "2026-12-23T20:04:16.975Z",
+          "position": 6,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "m3639x4txd08",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "rq86nd41r4t4",
+          "name": "Lagos, Nigeria - (LOS)",
+          "status": "under_maintenance",
+          "created_at": "2018-10-31T23:12:02.000Z",
+          "updated_at": "2026-12-11T01:06:19.875Z",
+          "position": 15,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "00gpj4s37mz4",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "fs644clrg00l",
+          "name": "Luanda, Angola - (LAD)",
+          "status": "operational",
+          "created_at": "2016-09-19T04:46:37.000Z",
+          "updated_at": "2026-12-22T18:40:47.052Z",
+          "position": 16,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "00gpj4s37mz4",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "nxdg2bbkf525",
+          "name": "Abidjan, C\u00f4te d\u2019Ivoire - (ABJ)",
+          "status": "operational",
+          "created_at": "2024-06-20T16:45:08.000Z",
+          "updated_at": "2026-12-24T12:08:53.066Z",
+          "position": 29,
+          "description": null,
+          "showcase": false,
+          "start_date": "2024-06-20",
+          "group_id": "00gpj4s37mz4",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "elh0a0nqx1s3",
+      "name": "Delayed Domain Registration",
+      "status": "resolved",
+      "created_at": "2026-12-10T19:39:36.127Z",
+      "updated_at": "2026-12-10T21:06:30.450Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-10T21:06:30.450Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3",
+      "started_at": "2026-12-10T19:39:36.126Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "z4p67z0h8dg4",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "elh0a0nqx1s3",
+          "created_at": "2026-12-10T21:06:30.450Z",
+          "updated_at": "2026-12-10T21:06:30.450Z",
+          "display_at": "2026-12-10T21:06:30.450Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "rkfxbiulsx2j",
+          "status": "identified",
+          "body": "Cloudflare is aware of, and investigating, an issue which potentially causes delays during domain transactions.",
+          "incident_id": "elh0a0nqx1s3",
+          "created_at": "2026-12-10T19:39:36.127Z",
+          "updated_at": "2026-12-10T19:39:36.127Z",
+          "display_at": "2026-12-10T19:39:36.127Z",
+          "affected_components": [
+            {
+              "code": "kn2xkt469vyh",
+              "name": "Registrar - Registrar",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "kn2xkt469vyh",
+          "name": "Registrar",
+          "status": "operational",
+          "created_at": "2019-07-31T14:19:17.000Z",
+          "updated_at": "2026-12-10T21:06:30.450Z",
+          "position": 1,
+          "description": "Cloudflare Registrar securely registers and manages customer domain names",
+          "showcase": false,
+          "start_date": null,
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "xgmf2gi54roi",
+      "name": "SSL Certificate Provisioning Delays",
+      "status": "resolved",
+      "created_at": "2026-12-10T11:53:04.238Z",
+      "updated_at": "2026-12-10T16:33:45.421Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-10T16:33:45.421Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/xgmf2gi54roi",
+      "started_at": "2026-12-10T11:53:04.236Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "vuqtg7sh1mi0",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "xgmf2gi54roi",
+          "created_at": "2026-12-10T16:33:45.421Z",
+          "updated_at": "2026-12-10T16:33:45.421Z",
+          "display_at": "2026-12-10T16:33:45.421Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "qo99f1r791tc",
+          "status": "identified",
+          "body": "The issue has been identified and a fix is being implemented.",
+          "incident_id": "xgmf2gi54roi",
+          "created_at": "2026-12-10T12:42:43.909Z",
+          "updated_at": "2026-12-10T12:42:43.909Z",
+          "display_at": "2026-12-10T12:42:43.909Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "zxp8jp27nkn7",
+          "status": "investigating",
+          "body": "Cloudflare is investigating delays in provisioning SSL certificates specific to Google. New SSL certificate provisioning is taking up to 120 minutes. SSL certificates already in production remain unaffected and are operating normally.",
+          "incident_id": "xgmf2gi54roi",
+          "created_at": "2026-12-10T11:53:04.238Z",
+          "updated_at": "2026-12-10T11:53:04.238Z",
+          "display_at": "2026-12-10T11:53:04.238Z",
+          "affected_components": [
+            {
+              "code": "cghykwlwsmn5",
+              "name": "SSL & TLS - SSL Certificate Provisioning",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [],
+      "reminder_intervals": null
+    },
+    {
+      "id": "snoxwzsrkfqo",
+      "name": "Increased errors with Cloudflare Workers and Pages Uploads",
+      "status": "resolved",
+      "created_at": "2026-12-09T21:13:19.268Z",
+      "updated_at": "2026-12-09T21:29:43.041Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-09T21:29:43.041Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo",
+      "started_at": "2026-12-09T21:13:19.267Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "ft0gn6zwb5w6",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "snoxwzsrkfqo",
+          "created_at": "2026-12-09T21:29:43.041Z",
+          "updated_at": "2026-12-09T21:29:43.041Z",
+          "display_at": "2026-12-09T21:29:43.041Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "swuk4i35qpbt",
+          "status": "monitoring",
+          "body": "Issue has been identified and fixed. Monitoring recovery",
+          "incident_id": "snoxwzsrkfqo",
+          "created_at": "2026-12-09T21:22:58.895Z",
+          "updated_at": "2026-12-09T21:22:58.895Z",
+          "display_at": "2026-12-09T21:22:58.895Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "he0lha5lq891",
+          "status": "investigating",
+          "body": "We are investigating reports of failures when uploading or deploying Cloudflare Workers and Pages scripts. Customers may encounter errors during script upload operations. Our team is actively investigating the root cause and will share further updates shortly.",
+          "incident_id": "snoxwzsrkfqo",
+          "created_at": "2026-12-09T21:13:19.268Z",
+          "updated_at": "2026-12-09T21:13:19.268Z",
+          "display_at": "2026-12-09T21:13:19.268Z",
+          "affected_components": [
+            {
+              "code": "vgxj684rcw7t",
+              "name": "Developer Services - Pages",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "57srcl8zcn7c",
+              "name": "Developer Services - Workers",
+              "old_status": "degraded_performance",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "57srcl8zcn7c",
+          "name": "Workers",
+          "status": "degraded_performance",
+          "created_at": "2019-01-24T16:49:08.000Z",
+          "updated_at": "2026-12-24T02:36:33.449Z",
+          "position": 1,
+          "description": "Cloudflare Workers provides a serverless execution environment that allows you to create new applications or augment existing ones without configuring or maintaining infrastructure",
+          "showcase": false,
+          "start_date": null,
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "vgxj684rcw7t",
+          "name": "Pages",
+          "status": "operational",
+          "created_at": "2021-04-16T21:04:08.000Z",
+          "updated_at": "2026-12-21T07:52:57.871Z",
+          "position": 12,
+          "description": null,
+          "showcase": false,
+          "start_date": "2021-04-16",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "q0xt1rlnok88",
+      "name": "Temporary disruption in logpush delivery",
+      "status": "resolved",
+      "created_at": "2026-12-10T17:22:31.139Z",
+      "updated_at": "2026-12-10T17:22:48.577Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-09T21:20:00.000Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/q0xt1rlnok88",
+      "started_at": "2026-12-09T20:40:00.000Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "x9zbqqkda2cx",
+          "status": "resolved",
+          "body": "Logpush delivery to some destinations were delayed for 40 minutes between 20:40 UTC and 21:20 UTC on 9th December.",
+          "incident_id": "q0xt1rlnok88",
+          "created_at": "2026-12-10T17:22:31.139Z",
+          "updated_at": "2026-12-10T17:22:31.139Z",
+          "display_at": "2026-12-09T21:20:00.000Z",
+          "affected_components": [
+            {
+              "code": "k0mgxrls5y1b",
+              "name": "Analytics & Observability - Logs",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "k0mgxrls5y1b",
+          "name": "Logs",
+          "status": "operational",
+          "created_at": "2016-03-20T18:49:07.000Z",
+          "updated_at": "2026-12-10T17:22:31.139Z",
+          "position": 3,
+          "description": "Enterprise Logpull and Logpush services",
+          "showcase": false,
+          "start_date": null,
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "rrefzjyk20ah",
+      "name": "Consumer WARP Errors",
+      "status": "resolved",
+      "created_at": "2026-12-09T21:06:25.570Z",
+      "updated_at": "2026-12-09T21:15:39.245Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-09T21:15:39.245Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/rrefzjyk20ah",
+      "started_at": "2026-12-09T21:06:25.568Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "cnbzk38ybd88",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "rrefzjyk20ah",
+          "created_at": "2026-12-09T21:15:39.245Z",
+          "updated_at": "2026-12-09T21:15:39.245Z",
+          "display_at": "2026-12-09T21:15:39.245Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "mlc65zx8pd7h",
+          "status": "investigating",
+          "body": "We are currently investigating an issue affecting consumer WARP resulting in authentication errors. New connections, device registrations, and key rotations are failing, while existing established connections remain unaffected. Zero Trust accounts are not impacted.",
+          "incident_id": "rrefzjyk20ah",
+          "created_at": "2026-12-09T21:06:25.570Z",
+          "updated_at": "2026-12-09T21:06:25.570Z",
+          "display_at": "2026-12-09T21:06:25.570Z",
+          "affected_components": [
+            {
+              "code": "bjvy4v384csg",
+              "name": "Zero Trust - WARP",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "bjvy4v384csg",
+          "name": "WARP",
+          "status": "degraded_performance",
+          "created_at": "2026-07-03T21:14:10.000Z",
+          "updated_at": "2026-12-18T07:25:49.797Z",
+          "position": 17,
+          "description": null,
+          "showcase": false,
+          "start_date": "2026-07-03",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "g80h2zlfznd0",
+      "name": "Cloudflare Dashboard issues in EU region",
+      "status": "resolved",
+      "created_at": "2026-12-09T19:24:26.729Z",
+      "updated_at": "2026-12-09T20:43:01.787Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-09T20:43:01.787Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/g80h2zlfznd0",
+      "started_at": "2026-12-09T19:24:26.728Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "e84m7tkfgxwh",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "g80h2zlfznd0",
+          "created_at": "2026-12-09T20:43:01.787Z",
+          "updated_at": "2026-12-09T20:43:01.787Z",
+          "display_at": "2026-12-09T20:43:01.787Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "uyrh7j746v5q",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "g80h2zlfznd0",
+          "created_at": "2026-12-09T20:22:24.854Z",
+          "updated_at": "2026-12-09T20:22:24.854Z",
+          "display_at": "2026-12-09T20:22:24.854Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "n2c384nssqn3",
+          "status": "identified",
+          "body": "The issue has been identified and a fix is being implemented.",
+          "incident_id": "g80h2zlfznd0",
+          "created_at": "2026-12-09T20:06:11.644Z",
+          "updated_at": "2026-12-09T20:06:11.644Z",
+          "display_at": "2026-12-09T20:06:11.644Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "aol1xhgeu8pc",
+          "status": "investigating",
+          "body": "Cloudflare is investigating issues with Cloudflare Dashboard. These issues do not affect the serving of cached files via the Cloudflare CDN or other security features at the Cloudflare Edge. Customers using the Dashboard may experience slow responses.",
+          "incident_id": "g80h2zlfznd0",
+          "created_at": "2026-12-09T19:24:26.729Z",
+          "updated_at": "2026-12-09T19:24:26.729Z",
+          "display_at": "2026-12-09T19:24:26.729Z",
+          "affected_components": [
+            {
+              "code": "3sq3s4d20ywk",
+              "name": "Dashboard & API - Dashboard",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "3sq3s4d20ywk",
+          "name": "Dashboard",
+          "status": "operational",
+          "created_at": "2014-10-09T03:32:07.000Z",
+          "updated_at": "2026-12-09T20:43:01.787Z",
+          "position": 1,
+          "description": "Dashboard where customers can view and make changes to their configurations at https://dash.cloudflare.com",
+          "showcase": false,
+          "start_date": null,
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "1nr1elmmgf2x",
+      "name": "Temporary Audit logs ingestion issues",
+      "status": "resolved",
+      "created_at": "2026-12-09T21:58:34.416Z",
+      "updated_at": "2026-12-09T21:58:51.419Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-09T18:45:00.000Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/1nr1elmmgf2x",
+      "started_at": "2026-12-09T14:10:00.000Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "lwhdt3zctaur",
+          "status": "resolved",
+          "body": "Cloudflare experienced temporary ingestion issues for our Audit Logs v1 product between 14:10 to 18:45UTC on 9th December 2026. Ingestion is now restored, logs not ingested during the affected period will be backfilled.",
+          "incident_id": "1nr1elmmgf2x",
+          "created_at": "2026-12-09T21:58:34.416Z",
+          "updated_at": "2026-12-09T21:58:34.416Z",
+          "display_at": "2026-12-09T18:45:00.000Z",
+          "affected_components": [
+            {
+              "code": "2469qcw8rvjp",
+              "name": "Dashboard & API - Audit Logs",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "2469qcw8rvjp",
+          "name": "Audit Logs",
+          "status": "operational",
+          "created_at": "2022-08-01T04:49:28.000Z",
+          "updated_at": "2026-12-09T21:58:34.416Z",
+          "position": 4,
+          "description": null,
+          "showcase": false,
+          "start_date": "2022-08-01",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "4x5x2l0xduu8",
+      "name": "Increased HTTP Errors in Oran, Algeria",
+      "status": "resolved",
+      "created_at": "2026-12-09T18:25:09.989Z",
+      "updated_at": "2026-12-09T18:25:28.293Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-09T18:12:00.000Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/4x5x2l0xduu8",
+      "started_at": "2026-12-09T17:00:00.000Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "csq74vf8q58s",
+          "status": "resolved",
+          "body": "Cloudflare identified an issue that caused an increased level of HTTP errors in Oran, Algeria (ORN) between 17:00 and 18:12 UTC on December 9, 2026. During this time, customers may have experienced HTTP errors. \n\nThis incident has been resolved.",
+          "incident_id": "4x5x2l0xduu8",
+          "created_at": "2026-12-09T18:25:09.989Z",
+          "updated_at": "2026-12-09T18:25:09.989Z",
+          "display_at": "2026-12-09T18:12:00.000Z",
+          "affected_components": [
+            {
+              "code": "41m926djhxpd",
+              "name": "Africa - Oran, Algeria - (ORN)",
+              "old_status": "under_maintenance",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "41m926djhxpd",
+          "name": "Oran, Algeria - (ORN)",
+          "status": "operational",
+          "created_at": "2023-05-05T16:40:30.000Z",
+          "updated_at": "2026-12-23T08:56:46.567Z",
+          "position": 20,
+          "description": null,
+          "showcase": false,
+          "start_date": "2023-05-05",
+          "group_id": "00gpj4s37mz4",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "t434k4xonhkg",
+      "name": "Increased HTTP Errors from Los Angeles, USA",
+      "status": "resolved",
+      "created_at": "2026-12-09T14:44:29.210Z",
+      "updated_at": "2026-12-09T14:44:47.634Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-09T14:12:00.000Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/t434k4xonhkg",
+      "started_at": "2026-12-09T12:12:00.000Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "31l5tjm15pxj",
+          "status": "resolved",
+          "body": "Cloudflare is aware of and has resolved an increased level of HTTP errors originating from our Los Angeles, USA (LAX) datacenter. This occurred between 12:12 and 14:12 UTC.",
+          "incident_id": "t434k4xonhkg",
+          "created_at": "2026-12-09T14:44:29.210Z",
+          "updated_at": "2026-12-09T14:44:29.210Z",
+          "display_at": "2026-12-09T14:12:00.000Z",
+          "affected_components": [
+            {
+              "code": "38w4zp21dlkc",
+              "name": "North America - Los Angeles, United States - (LAX)",
+              "old_status": "under_maintenance",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "4n0gb0kh02gf",
+              "name": "Network Services - Network",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "4n0gb0kh02gf",
+          "name": "Network",
+          "status": "operational",
+          "created_at": "2023-01-13T13:39:19.000Z",
+          "updated_at": "2026-12-24T10:04:55.274Z",
+          "position": 1,
+          "description": null,
+          "showcase": false,
+          "start_date": "2023-01-13",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "38w4zp21dlkc",
+          "name": "Los Angeles, United States - (LAX)",
+          "status": "under_maintenance",
+          "created_at": "2014-10-27T19:24:27.000Z",
+          "updated_at": "2026-12-24T10:00:25.884Z",
+          "position": 27,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "4l01sk5cdn5c",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "b5j7tkb3urz5",
+      "name": "Increased HTTP Errors from Karachi, Pakistan",
+      "status": "resolved",
+      "created_at": "2026-12-09T14:03:26.250Z",
+      "updated_at": "2026-12-09T14:03:41.858Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-09T13:51:00.000Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/b5j7tkb3urz5",
+      "started_at": "2026-12-09T13:22:00.000Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "4kjd0v8x7r4k",
+          "status": "resolved",
+          "body": "Cloudflare is aware of and has resolved an increased level of HTTP errors originating from our Karachi, Pakistan (KHI) datacenter. This occurred between 13:02 and 13:51.",
+          "incident_id": "b5j7tkb3urz5",
+          "created_at": "2026-12-09T14:03:26.250Z",
+          "updated_at": "2026-12-09T14:03:26.250Z",
+          "display_at": "2026-12-09T13:51:00.000Z",
+          "affected_components": [
+            {
+              "code": "f95c4c2zcg0t",
+              "name": "Asia - Karachi, Pakistan - (KHI)",
+              "old_status": "under_maintenance",
+              "new_status": "partial_outage"
+            },
+            {
+              "code": "4n0gb0kh02gf",
+              "name": "Network Services - Network",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "4n0gb0kh02gf",
+          "name": "Network",
+          "status": "operational",
+          "created_at": "2023-01-13T13:39:19.000Z",
+          "updated_at": "2026-12-24T10:04:55.274Z",
+          "position": 1,
+          "description": null,
+          "showcase": false,
+          "start_date": "2023-01-13",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "f95c4c2zcg0t",
+          "name": "Karachi, Pakistan - (KHI)",
+          "status": "operational",
+          "created_at": "2018-12-04T16:17:59.000Z",
+          "updated_at": "2026-12-23T22:00:47.105Z",
+          "position": 35,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "77867vxkttgw",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "iobqz9kw2ahz",
+      "name": "Increased Errors for Durable Objects and Downstream Services in Paris datacenter",
+      "status": "resolved",
+      "created_at": "2026-12-09T00:27:26.764Z",
+      "updated_at": "2026-12-09T01:18:30.423Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-09T00:48:45.831Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz",
+      "started_at": "2026-12-09T00:27:26.762Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "ms88h5e425ew",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "iobqz9kw2ahz",
+          "created_at": "2026-12-09T00:48:45.831Z",
+          "updated_at": "2026-12-09T00:48:45.831Z",
+          "display_at": "2026-12-09T00:48:45.831Z",
+          "affected_components": [
+            {
+              "code": "c9mqrzw6nzvg",
+              "name": "AI - AI Search",
+              "old_status": "operational",
+              "new_status": "operational"
+            },
+            {
+              "code": "nd77krz8224v",
+              "name": "Developer Services - Containers",
+              "old_status": "operational",
+              "new_status": "operational"
+            },
+            {
+              "code": "z0yd3sxqjqdm",
+              "name": "Developer Services - D1",
+              "old_status": "operational",
+              "new_status": "operational"
+            },
+            {
+              "code": "bty1yz6dhh0v",
+              "name": "Developer Services - Durable Objects",
+              "old_status": "operational",
+              "new_status": "operational"
+            },
+            {
+              "code": "pg21w9xb991r",
+              "name": "Developer Services - Workers Assets",
+              "old_status": "operational",
+              "new_status": "operational"
+            },
+            {
+              "code": "5df6y9z3fsky",
+              "name": "Developer Services - Workflows",
+              "old_status": "operational",
+              "new_status": "operational"
+            },
+            {
+              "code": "2cwyccg7b7xb",
+              "name": "Developer Services - Artifacts",
+              "old_status": "operational",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "kreihnomk89e",
+          "status": "investigating",
+          "body": "Cloudflare is investigating issues causing an increase of errors for Durable Objects and downstream services in Paris datacenter (CDG). We are working to analyze and mitigate this problem. \n\nMore updates to follow shortly.",
+          "incident_id": "iobqz9kw2ahz",
+          "created_at": "2026-12-09T00:27:26.764Z",
+          "updated_at": "2026-12-09T01:16:32.393Z",
+          "display_at": "2026-12-09T00:27:26.764Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "bty1yz6dhh0v",
+          "name": "Durable Objects",
+          "status": "operational",
+          "created_at": "2023-06-12T14:55:22.000Z",
+          "updated_at": "2026-12-23T02:43:37.768Z",
+          "position": 2,
+          "description": "Durable Objects provide low-latency coordination and consistent permanent storage for the Workers platform.",
+          "showcase": false,
+          "start_date": "2023-06-12",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "2cwyccg7b7xb",
+          "name": "Artifacts",
+          "status": "operational",
+          "created_at": "2026-07-16T17:07:32.000Z",
+          "updated_at": "2026-12-23T02:43:37.768Z",
+          "position": 3,
+          "description": null,
+          "showcase": false,
+          "start_date": "2026-07-16",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "c9mqrzw6nzvg",
+          "name": "AI Search",
+          "status": "operational",
+          "created_at": "2026-02-13T13:28:33.000Z",
+          "updated_at": "2026-12-23T02:43:37.768Z",
+          "position": 3,
+          "description": null,
+          "showcase": false,
+          "start_date": "2026-02-13",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "nd77krz8224v",
+          "name": "Containers",
+          "status": "operational",
+          "created_at": "2025-07-23T11:03:53.000Z",
+          "updated_at": "2026-12-23T02:43:37.768Z",
+          "position": 5,
+          "description": "Cloudflare Containers",
+          "showcase": false,
+          "start_date": "2025-07-23",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "z0yd3sxqjqdm",
+          "name": "D1",
+          "status": "operational",
+          "created_at": "2024-02-09T08:57:38.000Z",
+          "updated_at": "2026-12-23T02:43:37.768Z",
+          "position": 6,
+          "description": null,
+          "showcase": false,
+          "start_date": "2024-02-09",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "pg21w9xb991r",
+          "name": "Workers Assets",
+          "status": "operational",
+          "created_at": "2026-03-30T11:50:12.000Z",
+          "updated_at": "2026-12-23T02:43:37.768Z",
+          "position": 19,
+          "description": null,
+          "showcase": false,
+          "start_date": "2026-03-30",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "5df6y9z3fsky",
+          "name": "Workflows",
+          "status": "operational",
+          "created_at": "2025-04-04T09:39:26.000Z",
+          "updated_at": "2026-12-23T02:43:37.768Z",
+          "position": 23,
+          "description": "Workflows is Cloudflare Durable Execution engine, that give the ability to build and execute applications that are durable in the face of errors, network issues, upstream API outages, rate limits, and (most importantly) infrastructure failure.",
+          "showcase": false,
+          "start_date": "2025-04-04",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "nmqedpx9x5rc",
+      "name": "Unable to Change CNI Configuration",
+      "status": "resolved",
+      "created_at": "2026-12-08T18:14:10.138Z",
+      "updated_at": "2026-12-09T00:07:10.954Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-09T00:07:10.954Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/nmqedpx9x5rc",
+      "started_at": "2026-12-08T18:14:10.138Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "9kv2lv5d677b",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "nmqedpx9x5rc",
+          "created_at": "2026-12-09T00:07:10.954Z",
+          "updated_at": "2026-12-09T00:07:10.954Z",
+          "display_at": "2026-12-09T00:07:10.954Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "1ofdkhk8mfye",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "nmqedpx9x5rc",
+          "created_at": "2026-12-08T19:54:43.261Z",
+          "updated_at": "2026-12-08T19:54:43.261Z",
+          "display_at": "2026-12-08T19:54:43.261Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "s39i2bnvsjqc",
+          "status": "identified",
+          "body": "The issue has been identified and a fix is being implemented.",
+          "incident_id": "nmqedpx9x5rc",
+          "created_at": "2026-12-08T18:16:28.528Z",
+          "updated_at": "2026-12-08T18:16:28.528Z",
+          "display_at": "2026-12-08T18:16:28.528Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "5751pbf7gwjp",
+          "status": "investigating",
+          "body": "Cloudflare is aware of, and investigating an issue with CNI configurations. Existing CNIs are unaffected but modifications are failing.",
+          "incident_id": "nmqedpx9x5rc",
+          "created_at": "2026-12-08T18:14:10.138Z",
+          "updated_at": "2026-12-08T18:14:10.138Z",
+          "display_at": "2026-12-08T18:14:10.138Z",
+          "affected_components": [
+            {
+              "code": "jm5mggc2wp95",
+              "name": "Network Services - Cloud Network Interconnect (CNI)",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "jm5mggc2wp95",
+          "name": "Cloud Network Interconnect (CNI)",
+          "status": "operational",
+          "created_at": "2025-02-21T21:32:45.000Z",
+          "updated_at": "2026-12-09T00:07:10.954Z",
+          "position": 4,
+          "description": "Connect to Cloudflare's network directly via a virtual or dedicated port, from on-premises or cloud environments.",
+          "showcase": false,
+          "start_date": "2025-02-21",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "uyxfli4eltgp",
+      "name": "Access Configuration Update Delays",
+      "status": "resolved",
+      "created_at": "2026-12-08T17:20:54.240Z",
+      "updated_at": "2026-12-08T17:57:24.055Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-08T17:57:24.055Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/uyxfli4eltgp",
+      "started_at": "2026-12-08T17:20:54.240Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "rbhyevwlha05",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "uyxfli4eltgp",
+          "created_at": "2026-12-08T17:57:24.055Z",
+          "updated_at": "2026-12-08T17:57:24.055Z",
+          "display_at": "2026-12-08T17:57:24.055Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "69omvngsu2bv",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "uyxfli4eltgp",
+          "created_at": "2026-12-08T17:47:49.471Z",
+          "updated_at": "2026-12-08T17:47:49.471Z",
+          "display_at": "2026-12-08T17:47:49.471Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "e8dcsk7q8mmt",
+          "status": "identified",
+          "body": "Cloudflare engineering is investigating and issue causing application and policy updates to be delayed. Application authentication and policy enforcement is not impacted.",
+          "incident_id": "uyxfli4eltgp",
+          "created_at": "2026-12-08T17:20:54.240Z",
+          "updated_at": "2026-12-08T17:20:54.240Z",
+          "display_at": "2026-12-08T17:20:54.240Z",
+          "affected_components": [
+            {
+              "code": "w4k8yvhfb3vp",
+              "name": "Zero Trust - Access",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "w4k8yvhfb3vp",
+          "name": "Access",
+          "status": "operational",
+          "created_at": "2018-02-09T21:46:39.000Z",
+          "updated_at": "2026-12-08T17:57:24.055Z",
+          "position": 2,
+          "description": "Cloudflare Access determines who can reach your application by applying the Access policies you configure",
+          "showcase": false,
+          "start_date": null,
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "s2g82n3biqra",
+      "name": "Elevated latency and 5xx errors in Auckland",
+      "status": "resolved",
+      "created_at": "2026-12-08T08:37:21.189Z",
+      "updated_at": "2026-12-08T08:37:38.924Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-08T07:43:00.000Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/s2g82n3biqra",
+      "started_at": "2026-12-08T07:16:00.000Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "9zsbmag3b6qq",
+          "status": "resolved",
+          "body": "Between 07:16-07:43 UTC customers reaching Auckland, NZ may have experienced increased latency and elevated number of 5xx errors due to congestion.",
+          "incident_id": "s2g82n3biqra",
+          "created_at": "2026-12-08T08:37:21.189Z",
+          "updated_at": "2026-12-08T08:37:21.189Z",
+          "display_at": "2026-12-08T07:43:00.000Z",
+          "affected_components": [
+            {
+              "code": "c0f26cc4m7xk",
+              "name": "Oceania - Auckland, New Zealand - (AKL)",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "4n0gb0kh02gf",
+              "name": "Network Services - Network",
+              "old_status": "operational",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "4n0gb0kh02gf",
+          "name": "Network",
+          "status": "operational",
+          "created_at": "2023-01-13T13:39:19.000Z",
+          "updated_at": "2026-12-24T10:04:55.274Z",
+          "position": 1,
+          "description": null,
+          "showcase": false,
+          "start_date": "2023-01-13",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "c0f26cc4m7xk",
+          "name": "Auckland, New Zealand - (AKL)",
+          "status": "operational",
+          "created_at": "2015-01-23T13:11:06.000Z",
+          "updated_at": "2026-12-10T23:05:50.494Z",
+          "position": 2,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "q6qm6fvkst4h",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "bo4qdywxb4v1",
+      "name": "Stream Subscription Update Issue",
+      "status": "resolved",
+      "created_at": "2026-12-07T20:20:41.362Z",
+      "updated_at": "2026-12-07T21:01:10.008Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-07T21:01:10.008Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/bo4qdywxb4v1",
+      "started_at": "2026-12-07T20:20:41.362Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "6k4db74qdar9",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "bo4qdywxb4v1",
+          "created_at": "2026-12-07T21:01:10.008Z",
+          "updated_at": "2026-12-07T21:01:10.008Z",
+          "display_at": "2026-12-07T21:01:10.008Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "c7o3y6rg19fo",
+          "status": "identified",
+          "body": "Cloudflare has identified an issue with the checkout flow where a small subset of customers are unable to update or add Stream subscriptions. We are currently applying a fix.",
+          "incident_id": "bo4qdywxb4v1",
+          "created_at": "2026-12-07T20:20:41.362Z",
+          "updated_at": "2026-12-07T20:20:41.362Z",
+          "display_at": "2026-12-07T20:20:41.362Z",
+          "affected_components": [
+            {
+              "code": "47xg28c02lnk",
+              "name": "Media - Stream",
+              "old_status": "operational",
+              "new_status": "operational"
+            },
+            {
+              "code": "8m7bb706rh1c",
+              "name": "Dashboard & API - Subscriptions",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "47xg28c02lnk",
+          "name": "Stream",
+          "status": "operational",
+          "created_at": "2019-01-24T16:53:34.000Z",
+          "updated_at": "2026-12-07T21:01:10.008Z",
+          "position": 3,
+          "description": "Cloudflare Stream lets you or your end users upload, store, encode, and deliver live and on-demand video with one API, without configuring or maintaining infrastructure",
+          "showcase": false,
+          "start_date": null,
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "8m7bb706rh1c",
+          "name": "Subscriptions",
+          "status": "operational",
+          "created_at": "2024-01-19T10:58:03.000Z",
+          "updated_at": "2026-12-07T21:01:10.008Z",
+          "position": 8,
+          "description": "Changes to subscriptions or placing new orders for service",
+          "showcase": false,
+          "start_date": "2024-01-19",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "wwzyc199f9ae",
+      "name": "Degraded R2 download performance in Western North America",
+      "status": "resolved",
+      "created_at": "2026-12-07T18:20:38.285Z",
+      "updated_at": "2026-12-07T18:48:33.055Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-07T18:48:33.055Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/wwzyc199f9ae",
+      "started_at": "2026-12-07T18:20:38.285Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "w87wlhhlg9l4",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "wwzyc199f9ae",
+          "created_at": "2026-12-07T18:48:33.055Z",
+          "updated_at": "2026-12-07T18:48:33.055Z",
+          "display_at": "2026-12-07T18:48:33.055Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "c9klb60cf4vn",
+          "status": "monitoring",
+          "body": "R2 download performance in WNAM has returned to normal. We are continuing to monitor.",
+          "incident_id": "wwzyc199f9ae",
+          "created_at": "2026-12-07T18:42:11.613Z",
+          "updated_at": "2026-12-07T18:42:11.613Z",
+          "display_at": "2026-12-07T18:42:11.613Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "qlz55w9too4f",
+          "status": "investigating",
+          "body": "Cloudflare is aware of, and investigating an with degraded R2 download performance in Western North America.",
+          "incident_id": "wwzyc199f9ae",
+          "created_at": "2026-12-07T18:20:38.285Z",
+          "updated_at": "2026-12-07T18:20:38.285Z",
+          "display_at": "2026-12-07T18:20:38.285Z",
+          "affected_components": [
+            {
+              "code": "hb7g5sq2zz0h",
+              "name": "Developer Services - R2",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "hb7g5sq2zz0h",
+          "name": "R2",
+          "status": "operational",
+          "created_at": "2022-07-05T10:55:24.000Z",
+          "updated_at": "2026-12-21T07:52:57.871Z",
+          "position": 15,
+          "description": "High-performance storage for files and objects with zero egress charges",
+          "showcase": false,
+          "start_date": "2022-07-05",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "sx0zydi694sa",
+      "name": "Cloudflare Network Interconnect Performance Issues",
+      "status": "resolved",
+      "created_at": "2026-12-07T16:12:55.372Z",
+      "updated_at": "2026-12-07T18:06:01.612Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-07T18:06:01.612Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/sx0zydi694sa",
+      "started_at": "2026-12-07T16:12:55.371Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "eg7i5toklc3t",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "sx0zydi694sa",
+          "created_at": "2026-12-07T18:06:01.612Z",
+          "updated_at": "2026-12-07T18:06:01.612Z",
+          "display_at": "2026-12-07T18:06:01.612Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "sxlji37cb38l",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "sx0zydi694sa",
+          "created_at": "2026-12-07T17:54:23.610Z",
+          "updated_at": "2026-12-07T17:54:23.610Z",
+          "display_at": "2026-12-07T17:54:23.610Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "e8shg4z3tops",
+          "status": "investigating",
+          "body": "Cloudflare is investigating performance issues on a subset of Cloudflare Network Interconnects in Paris, FR. We are working to analyse and mitigate this problem. More updates to follow shortly.",
+          "incident_id": "sx0zydi694sa",
+          "created_at": "2026-12-07T16:12:55.372Z",
+          "updated_at": "2026-12-07T16:12:55.372Z",
+          "display_at": "2026-12-07T16:12:55.372Z",
+          "affected_components": [
+            {
+              "code": "w1br383gmlwj",
+              "name": "Europe - Paris, France - (CDG)",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "w1br383gmlwj",
+          "name": "Paris, France - (CDG)",
+          "status": "operational",
+          "created_at": "2014-10-27T20:36:46.000Z",
+          "updated_at": "2026-12-18T03:12:53.027Z",
+          "position": 37,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "zqxhg7y54vy8",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "o8s8o1hjhjmi",
+      "name": "Elevated R2 errors in Tel Aviv region",
+      "status": "resolved",
+      "created_at": "2026-12-06T19:09:01.874Z",
+      "updated_at": "2026-12-06T19:25:05.074Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-06T19:25:05.074Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/o8s8o1hjhjmi",
+      "started_at": "2026-12-06T19:09:01.874Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "k8umkt3zvb22",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "o8s8o1hjhjmi",
+          "created_at": "2026-12-06T19:25:05.074Z",
+          "updated_at": "2026-12-06T19:25:05.074Z",
+          "display_at": "2026-12-06T19:25:05.074Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "02rovsnxpykn",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "o8s8o1hjhjmi",
+          "created_at": "2026-12-06T19:19:36.639Z",
+          "updated_at": "2026-12-06T19:19:36.639Z",
+          "display_at": "2026-12-06T19:19:36.639Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "cm3v852vcofk",
+          "status": "investigating",
+          "body": "We are investigating an issue where requests to R2 in Tel Aviv region might experience elevated error rates.",
+          "incident_id": "o8s8o1hjhjmi",
+          "created_at": "2026-12-06T19:09:01.874Z",
+          "updated_at": "2026-12-06T19:09:01.874Z",
+          "display_at": "2026-12-06T19:09:01.874Z",
+          "affected_components": [
+            {
+              "code": "hb7g5sq2zz0h",
+              "name": "Developer Services - R2",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "hb7g5sq2zz0h",
+          "name": "R2",
+          "status": "operational",
+          "created_at": "2022-07-05T10:55:24.000Z",
+          "updated_at": "2026-12-21T07:52:57.871Z",
+          "position": 15,
+          "description": "High-performance storage for files and objects with zero egress charges",
+          "showcase": false,
+          "start_date": "2022-07-05",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "nkg8k3b47m44",
+      "name": "Elevated R2 errors for buckets in Western North America",
+      "status": "resolved",
+      "created_at": "2026-12-05T21:28:34.669Z",
+      "updated_at": "2026-12-05T22:13:57.933Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-05T22:13:57.933Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/nkg8k3b47m44",
+      "started_at": "2026-12-05T21:28:34.669Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "o05mzfv2tz1i",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "nkg8k3b47m44",
+          "created_at": "2026-12-05T22:13:57.933Z",
+          "updated_at": "2026-12-05T22:13:57.933Z",
+          "display_at": "2026-12-05T22:13:57.933Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "cipt1lxhx8ey",
+          "status": "investigating",
+          "body": "We are investigating an issue where requests to R2 buckets in Western North America may experience elevated error rates.",
+          "incident_id": "nkg8k3b47m44",
+          "created_at": "2026-12-05T21:28:34.669Z",
+          "updated_at": "2026-12-05T21:28:34.669Z",
+          "display_at": "2026-12-05T21:28:34.669Z",
+          "affected_components": [
+            {
+              "code": "hb7g5sq2zz0h",
+              "name": "Developer Services - R2",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "hb7g5sq2zz0h",
+          "name": "R2",
+          "status": "operational",
+          "created_at": "2022-07-05T10:55:24.000Z",
+          "updated_at": "2026-12-21T07:52:57.871Z",
+          "position": 15,
+          "description": "High-performance storage for files and objects with zero egress charges",
+          "showcase": false,
+          "start_date": "2022-07-05",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "u03uuo520xhp",
+      "name": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
+      "status": "resolved",
+      "created_at": "2026-12-05T14:08:13.437Z",
+      "updated_at": "2026-12-05T16:55:59.759Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-05T16:55:59.759Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/u03uuo520xhp",
+      "started_at": "2026-12-05T14:08:13.437Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "flf55cd9xdxo",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "u03uuo520xhp",
+          "created_at": "2026-12-05T16:55:59.759Z",
+          "updated_at": "2026-12-05T16:55:59.759Z",
+          "display_at": "2026-12-05T16:55:59.759Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "h8vcs5qj1mwo",
+          "status": "investigating",
+          "body": "We are seeing increased latency and errors for Workflows in the Western North America region (WNAM). Additionally, some users of Pages and Workers Builds may experience errors when starting builds.\n\nWe are still investigating this issue.",
+          "incident_id": "u03uuo520xhp",
+          "created_at": "2026-12-05T14:50:54.682Z",
+          "updated_at": "2026-12-05T14:50:54.682Z",
+          "display_at": "2026-12-05T14:50:54.682Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "e4zl5dv9hbw5",
+          "status": "investigating",
+          "body": "We are seeing Increased latency and errors for Workflows in Western North America region (WNAM).\nWe are currently investigating this issue.",
+          "incident_id": "u03uuo520xhp",
+          "created_at": "2026-12-05T14:08:13.437Z",
+          "updated_at": "2026-12-05T14:08:13.437Z",
+          "display_at": "2026-12-05T14:08:13.437Z",
+          "affected_components": [
+            {
+              "code": "5df6y9z3fsky",
+              "name": "Developer Services - Workflows",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "vgxj684rcw7t",
+              "name": "Developer Services - Pages",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "vcpsk0w6g86k",
+              "name": "Developer Services - Workers Builds",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "vgxj684rcw7t",
+          "name": "Pages",
+          "status": "operational",
+          "created_at": "2021-04-16T21:04:08.000Z",
+          "updated_at": "2026-12-21T07:52:57.871Z",
+          "position": 12,
+          "description": null,
+          "showcase": false,
+          "start_date": "2021-04-16",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "vcpsk0w6g86k",
+          "name": "Workers Builds",
+          "status": "operational",
+          "created_at": "2025-05-27T17:04:31.000Z",
+          "updated_at": "2026-12-21T07:52:57.871Z",
+          "position": 20,
+          "description": "Workers Builds is Cloudflare's native CI/CD system that allows you to integrate with GitHub or GitLab to automatically deploy changes with each new push to a selected branch (e.g. main).",
+          "showcase": false,
+          "start_date": "2025-05-27",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "5df6y9z3fsky",
+          "name": "Workflows",
+          "status": "operational",
+          "created_at": "2025-04-04T09:39:26.000Z",
+          "updated_at": "2026-12-23T02:43:37.768Z",
+          "position": 23,
+          "description": "Workflows is Cloudflare Durable Execution engine, that give the ability to build and execute applications that are durable in the face of errors, network issues, upstream API outages, rate limits, and (most importantly) infrastructure failure.",
+          "showcase": false,
+          "start_date": "2025-04-04",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "hy3lj647bygg",
+      "name": "Elevated R2 error rates in Dar es Salaam",
+      "status": "resolved",
+      "created_at": "2026-12-05T15:58:01.904Z",
+      "updated_at": "2026-12-05T16:13:01.257Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-05T16:13:01.257Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/hy3lj647bygg",
+      "started_at": "2026-12-05T15:58:01.904Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "ug1zxgfumpgn",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "hy3lj647bygg",
+          "created_at": "2026-12-05T16:13:01.257Z",
+          "updated_at": "2026-12-05T16:13:01.257Z",
+          "display_at": "2026-12-05T16:13:01.257Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "lwbk4nuw0dtw",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "hy3lj647bygg",
+          "created_at": "2026-12-05T16:07:39.598Z",
+          "updated_at": "2026-12-05T16:07:39.598Z",
+          "display_at": "2026-12-05T16:07:39.598Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "mrzxz23llqcd",
+          "status": "investigating",
+          "body": "Requests to R2 in Dar es Salaam (DAR) may experience higher error rates.",
+          "incident_id": "hy3lj647bygg",
+          "created_at": "2026-12-05T15:58:01.904Z",
+          "updated_at": "2026-12-05T15:58:01.904Z",
+          "display_at": "2026-12-05T15:58:01.904Z",
+          "affected_components": [
+            {
+              "code": "cscgtg7yfz1b",
+              "name": "Africa - Dar es Salaam, Tanzania - (DAR)",
+              "old_status": "operational",
+              "new_status": "operational"
+            },
+            {
+              "code": "hb7g5sq2zz0h",
+              "name": "Developer Services - R2",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "cscgtg7yfz1b",
+          "name": "Dar es Salaam, Tanzania - (DAR)",
+          "status": "operational",
+          "created_at": "2019-06-10T05:19:20.000Z",
+          "updated_at": "2026-12-21T19:17:46.223Z",
+          "position": 8,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "00gpj4s37mz4",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "hb7g5sq2zz0h",
+          "name": "R2",
+          "status": "operational",
+          "created_at": "2022-07-05T10:55:24.000Z",
+          "updated_at": "2026-12-21T07:52:57.871Z",
+          "position": 15,
+          "description": "High-performance storage for files and objects with zero egress charges",
+          "showcase": false,
+          "start_date": "2022-07-05",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "8xps7rlanp4j",
+      "name": "Workers for Platforms deploy errors in Wrangler",
+      "status": "resolved",
+      "created_at": "2026-12-04T22:39:46.603Z",
+      "updated_at": "2026-12-04T23:39:46.574Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-04T23:39:46.574Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/8xps7rlanp4j",
+      "started_at": "2026-12-04T22:39:46.602Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "jbzxm4bvwmqi",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "8xps7rlanp4j",
+          "created_at": "2026-12-04T23:39:46.574Z",
+          "updated_at": "2026-12-04T23:39:46.574Z",
+          "display_at": "2026-12-04T23:39:46.574Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "1b9ywbbdkoy8",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "8xps7rlanp4j",
+          "created_at": "2026-12-04T23:33:51.716Z",
+          "updated_at": "2026-12-04T23:33:51.716Z",
+          "display_at": "2026-12-04T23:33:51.716Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "ag0pukv8t72m",
+          "status": "identified",
+          "body": "Cloudflare has identified an issue impacting new Workers for Platforms scripts being deployed through Wrangler. We are working to mitigate the issue.",
+          "incident_id": "8xps7rlanp4j",
+          "created_at": "2026-12-04T22:39:46.603Z",
+          "updated_at": "2026-12-04T22:39:46.603Z",
+          "display_at": "2026-12-04T22:39:46.603Z",
+          "affected_components": [
+            {
+              "code": "57srcl8zcn7c",
+              "name": "Developer Services - Workers",
+              "old_status": "degraded_performance",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "57srcl8zcn7c",
+          "name": "Workers",
+          "status": "degraded_performance",
+          "created_at": "2019-01-24T16:49:08.000Z",
+          "updated_at": "2026-12-24T02:36:33.449Z",
+          "position": 1,
+          "description": "Cloudflare Workers provides a serverless execution environment that allows you to create new applications or augment existing ones without configuring or maintaining infrastructure",
+          "showcase": false,
+          "start_date": null,
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "2t8v134lo6g8",
+      "name": "Network Performance Issues in Helsinki",
+      "status": "resolved",
+      "created_at": "2026-12-04T00:18:16.479Z",
+      "updated_at": "2026-12-04T00:18:41.772Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-04T22:59:00.000Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/2t8v134lo6g8",
+      "started_at": "2026-12-04T21:07:00.000Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "npccbqtr30pk",
+          "status": "resolved",
+          "body": "Cloudflare identified an issue that affected network performance at our Helsinki facility between 21:07 and 22:59 UTC on December 03, 2026. During this time, customers may have experienced increased latency for traffic handled by this facility. \n\nThis incident has been resolved.",
+          "incident_id": "2t8v134lo6g8",
+          "created_at": "2026-12-04T00:18:16.479Z",
+          "updated_at": "2026-12-04T00:18:16.479Z",
+          "display_at": "2026-12-04T22:59:00.000Z",
+          "affected_components": [
+            {
+              "code": "7nm9m8m9txmf",
+              "name": "Europe - Helsinki, Finland - (HEL)",
+              "old_status": "under_maintenance",
+              "new_status": "operational"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "7nm9m8m9txmf",
+          "name": "Helsinki, Finland - (HEL)",
+          "status": "operational",
+          "created_at": "2016-09-12T14:38:09.000Z",
+          "updated_at": "2026-12-13T11:27:50.304Z",
+          "position": 19,
+          "description": null,
+          "showcase": false,
+          "start_date": null,
+          "group_id": "zqxhg7y54vy8",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "9g6zesv79jq6",
+      "name": "Elevated R2 latency for North America region",
+      "status": "resolved",
+      "created_at": "2026-12-04T15:36:29.188Z",
+      "updated_at": "2026-12-04T19:54:18.077Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-04T19:54:18.077Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/9g6zesv79jq6",
+      "started_at": "2026-12-04T15:36:29.188Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "ecd1z52nfe3f",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "9g6zesv79jq6",
+          "created_at": "2026-12-04T19:54:18.077Z",
+          "updated_at": "2026-12-04T19:54:18.077Z",
+          "display_at": "2026-12-04T19:54:18.077Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "h5rub3xhm0lg",
+          "status": "monitoring",
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "incident_id": "9g6zesv79jq6",
+          "created_at": "2026-12-04T19:15:19.466Z",
+          "updated_at": "2026-12-04T19:15:19.466Z",
+          "display_at": "2026-12-04T19:15:19.466Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "g5q6ib6btjn6",
+          "status": "investigating",
+          "body": "Cloudflare is investigating an issue resulting in elevated R2 upstream latency affecting the North America region (WNAM/ENAM). Users may experience increased response times when interacting with R2 storage in this location.",
+          "incident_id": "9g6zesv79jq6",
+          "created_at": "2026-12-04T15:36:29.188Z",
+          "updated_at": "2026-12-04T15:44:46.500Z",
+          "display_at": "2026-12-04T15:36:29.188Z",
+          "affected_components": [
+            {
+              "code": "hb7g5sq2zz0h",
+              "name": "Developer Services - R2",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "hb7g5sq2zz0h",
+          "name": "R2",
+          "status": "operational",
+          "created_at": "2022-07-05T10:55:24.000Z",
+          "updated_at": "2026-12-21T07:52:57.871Z",
+          "position": 15,
+          "description": "High-performance storage for files and objects with zero egress charges",
+          "showcase": false,
+          "start_date": "2022-07-05",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "d8gph0w0uzdx",
+      "name": "Cloudflare Observability Dashboard / API",
+      "status": "resolved",
+      "created_at": "2026-12-04T12:52:37.861Z",
+      "updated_at": "2026-12-04T15:29:24.963Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-04T15:29:24.963Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/d8gph0w0uzdx",
+      "started_at": "2026-12-04T12:52:37.861Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "94a9lg63rbar",
+          "status": "resolved",
+          "body": "This incident has been resolved.",
+          "incident_id": "d8gph0w0uzdx",
+          "created_at": "2026-12-04T15:29:24.963Z",
+          "updated_at": "2026-12-04T15:29:24.963Z",
+          "display_at": "2026-12-04T15:29:24.963Z",
+          "affected_components": null,
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "rfq16rxuh3e4",
+          "status": "investigating",
+          "body": "Cloudflare is investigating issues with Cloudflare Observability product and related APIs. \nThese issues do not affect the serving of cached files via the Cloudflare CDN, other security features at the Cloudflare Edge, or Workers functionality. \nCustomers using the Observability pages on the Dashboard / Cloudflare APIs are impacted as requests might fail and/or errors may be displayed.",
+          "incident_id": "d8gph0w0uzdx",
+          "created_at": "2026-12-04T12:52:37.861Z",
+          "updated_at": "2026-12-04T12:52:37.861Z",
+          "display_at": "2026-12-04T12:52:37.861Z",
+          "affected_components": [
+            {
+              "code": "g4tb35rs9yw7",
+              "name": "Dashboard & API - API",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            },
+            {
+              "code": "3sq3s4d20ywk",
+              "name": "Dashboard & API - Dashboard",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "3sq3s4d20ywk",
+          "name": "Dashboard",
+          "status": "operational",
+          "created_at": "2014-10-09T03:32:07.000Z",
+          "updated_at": "2026-12-09T20:43:01.787Z",
+          "position": 1,
+          "description": "Dashboard where customers can view and make changes to their configurations at https://dash.cloudflare.com",
+          "showcase": false,
+          "start_date": null,
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        },
+        {
+          "id": "g4tb35rs9yw7",
+          "name": "API",
+          "status": "operational",
+          "created_at": "2014-10-09T03:32:07.000Z",
+          "updated_at": "2026-12-04T15:29:24.963Z",
+          "position": 2,
+          "description": "Application programming interface (API) for customers to read and write their configurations at https://api.cloudflare.com",
+          "showcase": false,
+          "start_date": null,
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    },
+    {
+      "id": "7a387ufsxmo3",
+      "name": "Network Performance Issues in Western North America",
+      "status": "resolved",
+      "created_at": "2026-12-04T12:27:49.644Z",
+      "updated_at": "2026-12-04T12:59:53.241Z",
+      "monitoring_at": null,
+      "resolved_at": "2026-12-04T10:45:00.000Z",
+      "impact": "minor",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/7a387ufsxmo3",
+      "started_at": "2026-12-04T10:30:00.000Z",
+      "page_id": "yh6f0r4529hb",
+      "incident_updates": [
+        {
+          "id": "m62c8byhw7w2",
+          "status": "resolved",
+          "body": "Cloudflare is aware of, and has resolved, issues with network performance in Western North America. This was caused by maintenance in our Portland, Oregon data center.",
+          "incident_id": "7a387ufsxmo3",
+          "created_at": "2026-12-04T12:27:49.644Z",
+          "updated_at": "2026-12-04T12:59:53.241Z",
+          "display_at": "2026-12-04T10:45:00.000Z",
+          "affected_components": [
+            {
+              "code": "4n0gb0kh02gf",
+              "name": "Network Services - Network",
+              "old_status": "operational",
+              "new_status": "degraded_performance"
+            }
+          ],
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "4n0gb0kh02gf",
+          "name": "Network",
+          "status": "operational",
+          "created_at": "2023-01-13T13:39:19.000Z",
+          "updated_at": "2026-12-24T10:04:55.274Z",
+          "position": 1,
+          "description": null,
+          "showcase": false,
+          "start_date": "2023-01-13",
+          "group_id": "1km35smx8p41",
+          "page_id": "yh6f0r4529hb",
+          "group": false,
+          "only_show_if_degraded": false
+        }
+      ],
+      "reminder_intervals": null
+    }
+  ]
+}
